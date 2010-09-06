@@ -1,3 +1,7 @@
+h1. Getting Started
+
+* [[Example Application]]
+
 h1. Settings
 
 Express may be customized using the *set()*, *enable()*, and *disable()* functions. These may
