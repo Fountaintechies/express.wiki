@@ -30,3 +30,9 @@ h1. Element Collections
 
 [[Element Collections]] extend the [[Collections]] API with a layer which uses libxmljs to parse markup, and
 additional methods to traverse elements, inspect attributes and more.
+
+h1. Recommended Libraries
+
+The following libraries are recommended for use with Express in order to create robust applications.
+
+* "ext.js":http://github.com/visionmedia/ext.js JavaScript extensions and utilities
