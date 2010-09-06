@@ -1,1 +1,6 @@
-Welcome to the express wiki!
+
+h1. Settings
+
+Express may be customized using the *set()*, *enable()*, and *disable()* functions. These may
+also be customized within *configure()* blocks for specific environment settings. Visit the [[Settings]]
+page for more information.
