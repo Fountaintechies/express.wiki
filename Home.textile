@@ -2,6 +2,12 @@ h1. Getting Started
 
 To get a quick start take a look at the [[Example Application]].
 
+h1. Getting Involved
+
+* Discuss the framework at the "Express Google Group":http://groups.google.com/group/express-js
+* Post an issue or feature request at the "Issue Queue":http://github.com/visionmedia/express/issues
+* Follow "tjholowaychuk":http://twitter.com/tjholowaychuk on twitter to keep up to date
+
 h1. Settings
 
 Express may be customized using the *set()*, *enable()*, and *disable()* functions. These may
