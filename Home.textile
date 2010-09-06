@@ -23,3 +23,4 @@ h1. Applications Built With Express
 
 * "Humming Bird":http://mnutt.github.com/hummingbird/ - realtime web app visualization
 * "Realie":http://github.com/laktek/realie - realtime collaborative text editor
+* Lazeroids ("code":http://github.com/gerad/lazeroids-node) ("site":http://lazeroids.com) - massively multiplayer html5 asteroids
