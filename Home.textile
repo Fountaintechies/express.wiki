@@ -1,19 +1,9 @@
-h1. Getting Involved
-
+* View documentation at "ExpressJS.com":http://expressjs.com
 * Discuss the framework at the "Express Google Group":http://groups.google.com/group/express-js
 * Post an issue or feature request at the "Issue Queue":http://github.com/visionmedia/express/issues
 * Follow "tjholowaychuk":http://twitter.com/tjholowaychuk on twitter to keep up to date
 * View the "Source":http://github.com/visionmedia/express
 
-h1. First Express Application
-
-Follow this guide to [[Get Started]] with installing and writing your first little express application.
-
-h1. Settings
-
-Express may be customized using the *set()*, *enable()*, and *disable()* functions. These may
-also be customized within *configure()* blocks for specific environment settings. Visit the [[Settings]]
-page for more information.
 
 h1. Routing
 
