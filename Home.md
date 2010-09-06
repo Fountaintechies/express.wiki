@@ -1,10 +1,10 @@
-
 ## Others
 
 Misc modules that extend Express or provide useful utilities.
 
  - [Express Contrib](http://github.com/visionmedia/express-contrib) -- Small utilities for Express
  - [Ext](http://github.com/visionmedia/ext.js) -- Augmented JavaScript utilities (printf, date helpers, iteration helpers, etc)
+ - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
 
 ## Template Engines
 
