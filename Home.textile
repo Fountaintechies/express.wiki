@@ -12,3 +12,13 @@ h1. Plugins
 
 Express can be extended without core modification, by using *"Plugins"*. There are several core plugins
 available for optional use. View the [[Plugins]] page for more information.
+
+h1. Collections
+
+[[Collections]] keep core prototypes clean by providing a jQuery-like API for working with arrays, objects,
+array-like objects and more.
+
+h1. Element Collections
+
+[[Element Collections]] extend the [[Collections]] API with a layer which uses libxmljs to parse markup, and
+additional methods to traverse elements, inspect attributes and more.
