@@ -5,6 +5,10 @@ h1. Getting Involved
 * Follow "tjholowaychuk":http://twitter.com/tjholowaychuk on twitter to keep up to date
 * View the "Source":http://github.com/visionmedia/express
 
+h1. First Express Application
+
+Follow this guide to [[Get Started]] with installing and writing your first little express application.
+
 h1. Settings
 
 Express may be customized using the *set()*, *enable()*, and *disable()* functions. These may
