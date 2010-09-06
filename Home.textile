@@ -3,6 +3,7 @@ h1. Getting Involved
 * Discuss the framework at the "Express Google Group":http://groups.google.com/group/express-js
 * Post an issue or feature request at the "Issue Queue":http://github.com/visionmedia/express/issues
 * Follow "tjholowaychuk":http://twitter.com/tjholowaychuk on twitter to keep up to date
+* View the "Source":http://github.com/visionmedia/express
 
 h1. Settings
 
