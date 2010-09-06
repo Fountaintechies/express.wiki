@@ -22,4 +22,4 @@ h1. Articles
 h1. Applications Built With Express
 
 * "Humming Bird":http://mnutt.github.com/hummingbird/ - realtime web app visualization
-* "Realie": http://github.com/laktek/realie - realtime collaborative text editor
+* "Realie":http://github.com/laktek/realie - realtime collaborative text editor
