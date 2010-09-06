@@ -36,3 +36,7 @@ h1. Recommended Libraries
 The following libraries are recommended for use with Express in order to create robust applications.
 
 * "ext.js":http://github.com/visionmedia/ext.js JavaScript extensions and utilities
+
+h1. Articles
+
+* "Building a blog using mongoDB and Express":http://howtonode.org/express-mongodb
