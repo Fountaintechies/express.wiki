@@ -10,6 +10,11 @@ Express may be customized using the *set()*, *enable()*, and *disable()* functio
 also be customized within *configure()* blocks for specific environment settings. Visit the [[Settings]]
 page for more information.
 
+h1. Routing
+
+Express supports a variety of routing capabilities, similar to that of Sinatra. The [[Routing]] page contains
+common, and uncommon use-case scenarios.
+
 h1. Plugins
 
 Express can be extended without core modification, by using *"Plugins"*. There are several core plugins
