@@ -1,6 +1,10 @@
-
 h1. Settings
 
 Express may be customized using the *set()*, *enable()*, and *disable()* functions. These may
 also be customized within *configure()* blocks for specific environment settings. Visit the [[Settings]]
 page for more information.
+
+h1. Plugins
+
+Express can be extended without core modification, by using *"Plugins"*. There are several core plugins
+available for optional use. View the [[Plugins]] page for more information.
