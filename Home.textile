@@ -1,6 +1,3 @@
-h1. Getting Started
-
-To get a quick start take a look at the [[Example Application]].
 
 h1. Getting Involved
 
