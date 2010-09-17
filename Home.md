@@ -20,3 +20,4 @@ Middleware commonly used with Express projects.
 
  - [Connect Form](http://github.com/visionmedia/connect-form) -- Multipart form post parsing middleware
  - [Connect Redis](http://github.com/visionmedia/connect-redis) -- Redis session store
+ - [Express CSRF](http://github.com/hanssonlarsson/express-csrf) -- Express cross-site request forgery protection
