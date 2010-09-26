@@ -13,6 +13,7 @@ Template engines that are Express compliant out of the box.
  - [Jade](http://github.com/visionmedia/jade) -- Haml inspired template engine
  - [Haml.js](http://github.com/visionmedia/haml.js) -- Haml implementation
  - [EJS](http://github.com/visionmedia/ejs) -- Embedded JavaScript template engine
+ - [hbs](http://github.com/donpark/hbs) -- Handlebars.js template engine adator
 
 ## Middleware
 
