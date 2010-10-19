@@ -1,7 +1,7 @@
 **Ubuntu Server 10.4**
 
 **g++**
-Required for compiling stuff 
+Required for compiling stuff
 Install
 apt-get install g++
 
