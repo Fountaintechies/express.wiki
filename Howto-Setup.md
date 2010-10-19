@@ -7,7 +7,9 @@ Required to compile stuff
 ```apt get install g++```
 
 **openssh-server**
+
 Access the server from port 22 
+
 ```apt-get install openssh-server``` 
 
 **nodejs**
