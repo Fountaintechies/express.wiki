@@ -1,24 +1,15 @@
 **Ubuntu Server 10.4**
 
 **g++**
-Required for compiling stuff
-Install
-´´´apt-get install g++´´´
-
-```ruby
-  ··def foo
-  ····puts 'bar'
-  ··end¬
-  ```
-
+Required to compile stuff
+```apt get install g++```
 
 **openssh-server**
 Access the server from port 22 
-Install
-apt-get install openssh-server 
+```apt-get install openssh-server``` 
 
 **nodejs**
-nonblocking webserver 
+nonblocking webserver
 Install
 wget http://nodejs.org/dist/node-v0.2.0.tar.gz
 tar -xvf node-v0.2.0.tar.gz
