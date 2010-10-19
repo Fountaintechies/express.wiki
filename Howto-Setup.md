@@ -1,7 +1,9 @@
 **Ubuntu Server 10.4**
 
 **g++**
+
 Required to compile stuff
+
 ```apt get install g++```
 
 **openssh-server**
