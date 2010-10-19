@@ -1,19 +1,19 @@
 # Setup howto
 ## Ubuntu Server 10.4
 
-### g++**
+### g++
 
 Required to compile stuff
 
 ```apt get install g++```
 
-**openssh-server**
+### openssh-server
 
 Access the server from port 22 
 
 ```apt-get install openssh-server``` 
 
-**nodejs**
+### nodejs
 
 nonblocking webserver
 
@@ -29,7 +29,7 @@ nonblocking webserver
 
 ```sudo make install``` 
 
-**npm** 
+### npm
 npm is a apt-get like tool to get nodejs packages
 
 get npm from http://github.com/isaacs/npm/downloads
