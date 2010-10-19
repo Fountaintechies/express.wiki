@@ -30,17 +30,17 @@ nonblocking webserver
 
 **npm** 
 npm is a apt-get like tool to get nodejs packages
-Install
+
 get npm from http://github.com/isaacs/npm/downloads
+
 unpack and build 
+
 docs: http://github.com/isaacs/npm
 
 **express.js **
 express.sj is a web development framework for nodejs 
-Install
-npm express
+```npm express```
 
 **expresso** 
 expresso is a test addon framework for node.js
-Install
-npm expresso 
+```npm expresso``` 
