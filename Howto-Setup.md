@@ -5,6 +5,13 @@ Required for compiling stuff
 Install
 ´´´apt-get install g++´´´
 
+```ruby
+  ··def foo
+  ····puts 'bar'
+  ··end¬
+  ```
+
+
 **openssh-server**
 Access the server from port 22 
 Install
