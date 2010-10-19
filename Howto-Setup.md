@@ -3,7 +3,7 @@
 **g++**
 Required for compiling stuff
 Install
-'´´´apt-get install g++´´´
+´´´apt-get install g++´´´
 
 **openssh-server**
 Access the server from port 22 
