@@ -25,9 +25,7 @@ nonblocking webserver
 ### npm
 npm is a apt-get like tool to get nodejs packages
 
-get npm from (http://github.com/isaacs/npm/downloads)[http://github.com/isaacs/npm/downloads]
-
-unpack and build 
+    $ curl http://npmjs.org/install.sh | sh
 
 docs: (http://github.com/isaacs/npm)[http://github.com/isaacs/npm]
 
