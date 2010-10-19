@@ -1,7 +1,7 @@
 # Setup howto
 ## Ubuntu Server 10.4
 
-**g++**
+### g++**
 
 Required to compile stuff
 
