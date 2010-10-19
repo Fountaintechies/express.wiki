@@ -1,5 +1,5 @@
 # Setup howto
-## Ubuntu Server 10.4
+## Ubuntu Server 10.04
 
 ### g++
 
