@@ -1,4 +1,5 @@
-**Ubuntu Server 10.4**
+# Setup howto
+## Ubuntu Server 10.4
 
 **g++**
 
