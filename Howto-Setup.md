@@ -27,7 +27,7 @@ npm is a apt-get like tool to get nodejs packages
 
     $ curl http://npmjs.org/install.sh | sh
 
-docs: (http://github.com/isaacs/npm)[http://github.com/isaacs/npm]
+docs: [http://github.com/isaacs/npm](http://github.com/isaacs/npm)
 
 ### express.js
 
