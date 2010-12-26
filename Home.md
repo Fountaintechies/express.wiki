@@ -3,6 +3,7 @@
 Misc modules that extend Express or provide useful utilities.
 
  - [Express Contrib](http://github.com/visionmedia/express-contrib) -- Small utilities for Express
+-  [Express Helpers](https://github.com/masahiroh/express-helpers) -- Misc view helpers for Express
  - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
 
 ## Template Engines
@@ -20,4 +21,5 @@ Middleware commonly used with Express projects.
 
  - [Connect Form](http://github.com/visionmedia/connect-form) -- Multipart form post parsing middleware
  - [Connect Redis](http://github.com/visionmedia/connect-redis) -- Redis session store
+-  [Connect MongoDB](https://github.com/masylum/connect-mongodb) -- MongoDB session store
  - [Express CSRF](http://github.com/hanssonlarsson/express-csrf) -- Express cross-site request forgery protection
