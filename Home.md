@@ -3,7 +3,7 @@
 Misc modules that extend Express or provide useful utilities.
 
  - [Express Messages](http://github.com/visionmedia/express-messages) -- Flash message display dynamicHelper
- - [Express Configuration](http://github.com/visionmedia/express-configurations) -- Async configuration
+ - [Express Configuration](http://github.com/visionmedia/express-configuration) -- Async configuration
  - [Express Resource](http://github.com/visionmedia/express-resource) -- Resourceful routing
 -  [Express Helpers](https://github.com/masahiroh/express-helpers) -- Misc view helpers for Express
  - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
