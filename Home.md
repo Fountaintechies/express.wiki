@@ -22,7 +22,7 @@ Template engines that are Express compliant out of the box.
 Middleware commonly used with Express projects.
 
  - [Connect Form](http://github.com/visionmedia/connect-form) -- Multipart form post parsing middleware
--  [Connect Auth](https://github.com/ciaranj/connect-auth) -- Authentication middleware for Connect
+ -  [Connect Auth](https://github.com/ciaranj/connect-auth) -- Authentication middleware for Connect
  - [Connect Redis](http://github.com/visionmedia/connect-redis) -- Redis session store
--  [Connect MongoDB](https://github.com/masylum/connect-mongodb) -- MongoDB session store
+ -  [Connect MongoDB](https://github.com/masylum/connect-mongodb) -- MongoDB session store
  - [Express CSRF](http://github.com/hanssonlarsson/express-csrf) -- Express cross-site request forgery protection
