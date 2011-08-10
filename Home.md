@@ -17,6 +17,7 @@ Template engines that are Express compliant out of the box.
  - [Haml.js](http://github.com/visionmedia/haml.js) -- Haml implementation
  - [EJS](http://github.com/visionmedia/ejs) -- Embedded JavaScript template engine
  - [hbs](http://github.com/donpark/hbs) -- adaptor for Handlebars.js, an extension of Mustache.js template engine
+ - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
 
 ## Middleware
 
