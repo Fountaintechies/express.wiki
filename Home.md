@@ -28,3 +28,4 @@ Middleware commonly used with Express projects.
  - [Connect Redis](http://github.com/visionmedia/connect-redis) -- Redis session store
  -  [Connect MongoDB](https://github.com/masylum/connect-mongodb) -- MongoDB session store
  - [Express CSRF](http://github.com/hanssonlarsson/express-csrf) -- Express cross-site request forgery protection
+ - [Passport](https://github.com/jaredhanson/passport) -- Simple, unobtrusive authentication framework for Connect and Express
