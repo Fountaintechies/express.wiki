@@ -16,7 +16,7 @@
 
   - `res.send(body[, code])` is now `res.send([code,] body)`
   - `res.redirect(url[, code])` is now `res.redirect([code,] url)`
-  - `res.json(obj[, code])` is now `res.json([code,] obj)
+  - `res.json(obj[, code])` is now `res.json([code,] obj)`
   - renamed `app.register()` to `app.engine()`
 
 ## Template engine integration
