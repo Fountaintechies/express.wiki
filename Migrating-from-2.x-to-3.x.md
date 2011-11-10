@@ -18,6 +18,7 @@
   - `res.redirect(url[, code])` is now `res.redirect([code,] url)`
   - `res.json(obj[, code])` is now `res.json([code,] obj)`
   - renamed `app.register()` to `app.engine()`
+  - template engine compliance from `engine.compile(str, options) => Function` to TODO
 
 ## Template engine integration
 
