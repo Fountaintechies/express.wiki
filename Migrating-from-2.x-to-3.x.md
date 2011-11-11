@@ -22,7 +22,35 @@
 
 ## Template engine integration
 
- .. todo
+ Express 2x template engine compatibility required the following module export:
+
+```js
+exports.compile = function(templateString, options) {
+  return a Function;
+};
+```
+
+  Express 3x template engines should export the following:
+
+```js
+exports.__express = function(filename, options, callback) {
+  callback(err, string);
+};
+```
+
+  If a template engine does not expose this method, you're not out of luck, the `app.engine()` method allows you to map any function to an extension. Suppose you had a markdown library and wanted to render `.md` files, but this library did not support Express, your `app.engine()` call may look something like this:
+
+```js
+var markdown = require('some-markdown-library');
+
+app.engine('md', function(path, options, fn){
+  fs.readFile(path, 'utf8', function(err, str){
+    if (err) return fn(err);
+    str = markdown.parse(str).toString();
+    fn(null, str);
+  });
+});
+```
 
 ## View system changes
 
