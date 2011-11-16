@@ -7,7 +7,6 @@ Misc modules that extend Express or provide useful utilities.
  - [Express Configuration](http://github.com/visionmedia/express-configuration) -- Async configuration
  - [Express Resource](http://github.com/visionmedia/express-resource) -- Resourceful routing
  -  [Express Helpers](https://github.com/masahiroh/express-helpers) -- Misc view helpers for Express
- - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
 
 ## Template Engines
 
@@ -24,6 +23,8 @@ Template engines that are Express compliant out of the box.
   - [RailwayJS](http://railwayjs.com/) -- High-level MVC framework inspired by RoR
   - [Calipso](https://github.com/cliftonc/calipso) -- A Content Management System based on Express & Mongoose
   - [Bones](https://github.com/developmentseed/bones) -- A client/server application framework built with Express & Backbone
+  - [https://github.com/datapimp/backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio) -- Boilerplate app supplying backbone, mongoose, and socket.io
+  - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more. 
 
 ## Middleware
 
