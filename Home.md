@@ -1,3 +1,6 @@
+ - [[Migrating from 2.x to 3.x]]
+ - [[New features in 3.x]]
+
 ## Others
 
 Misc modules that extend Express or provide useful utilities.
