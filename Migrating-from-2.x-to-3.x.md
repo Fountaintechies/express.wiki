@@ -14,13 +14,42 @@
  
 ## Changed
 
-  - `express.createServer()` is now simply `express()`
-  - the return value of `express()` is no longer a `net.Server`, it's a js `Function` (your "app" is a function)
   - `res.send(body[, code])` is now `res.send([code,] body)`
   - `res.redirect(url[, code])` is now `res.redirect([code,] url)`
   - `res.json(obj[, code])` is now `res.json([code,] obj)`
   - renamed `app.register()` to `app.engine()`
   - template engine compliance from `engine.compile(str, options) => Function` to `engine.__express(filename, options, callback)`
+  - `express.createServer()` is now simply `express()`
+
+## Application function
+
+ The return value of `express()` is a JavaScript `Function`, encapsulating everything
+ that makes an Express app tick. This means you can easily setup HTTP and HTTPS versions
+ of your application by passing it to node's `http.createServer()`:
+
+```js
+...
+var app = express();
+http.createServer(app).listen(80);
+http.createServer(options, app).listen(443);
+```
+
+ For convenience, and smaller applications the `app.listen()` method takes the same arguments,
+ wrapping in an HTTP server. The following are equivalent:
+
+```js
+var app = express();
+app.listen(3000);
+```
+
+and
+
+```js
+var app = express()
+  , http = require('http');
+
+http.createServer(app).listen(3000);
+```
 
 ## Template engine integration
 
