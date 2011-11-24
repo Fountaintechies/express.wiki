@@ -14,6 +14,8 @@
  
 ## Changed
 
+  - `express.createServer()` is now simply `express()`
+  - the return value of `express()` is no longer a `net.Server`, it's a js `Function` (your "app" is a function)
   - `res.send(body[, code])` is now `res.send([code,] body)`
   - `res.redirect(url[, code])` is now `res.redirect([code,] url)`
   - `res.json(obj[, code])` is now `res.json([code,] obj)`
