@@ -17,6 +17,7 @@
   - `res.send(body[, code])` is now `res.send([code,] body)`
   - `res.redirect(url[, code])` is now `res.redirect([code,] url)`
   - `res.json(obj[, code])` is now `res.json([code,] obj)`
+  - `req.flash()` is now `req.notify()`
   - renamed `app.register()` to `app.engine()`
   - template engine compliance from `engine.compile(str, options) => Function` to `engine.__express(filename, options, callback)`
   - `express.createServer()` is now simply `express()`
