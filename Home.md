@@ -22,6 +22,8 @@ Template engines that are Express compliant out of the box.
  - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
  - [swig](https://github.com/paularmstrong/swig) -- ast, Django-like template engine
 
+ The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
+
 ## Frameworks built with Express
 
   - [RailwayJS](http://railwayjs.com/) -- High-level MVC framework inspired by RoR
