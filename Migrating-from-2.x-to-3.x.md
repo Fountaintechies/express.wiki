@@ -11,7 +11,7 @@
   - "hints" setting
   - `req.isXMLHttpRequest` (use `req.xhr`)
   - `app.error()` (use middleware with (err, req, res, next))
-  - `req.flash()` (just use sessions)
+  - `req.flash()` (just use sessions: `req.session.messages = ['foo']` etc)
  
 ## Changed
 
