@@ -1,4 +1,3 @@
-
 ## Application
 
   - `app.head()` support
@@ -22,4 +21,5 @@
   - `res.set(field, value)` set field value
   - `res.set(obj)` set several field values
   - `res.type(path)` alias of previous `res.contentType(path)`
+  - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
   - JSON cookie support
