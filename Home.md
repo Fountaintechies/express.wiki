@@ -3,7 +3,7 @@
 
 ## Others
 
-Misc modules that extend Express or provide useful utilities
+Misc modules that extend Express or provide useful utilities.
 
  - [Express Expose](http://github.com/visionmedia/express-expose) -- Expose js objects, functions, and modules to client-side scripts
  - [Express Messages](http://github.com/visionmedia/express-messages) -- Flash message display dynamicHelper
