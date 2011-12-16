@@ -92,6 +92,8 @@ app.engine('md', function(path, options, fn){
 
  This also enables template engines to supply their own means of inheritance, for example later releases of Jade provide Django-inspired template inheritance, where the view being rendering specifies the layout it wants to extend.
 
+ Post-release we may end up building an Express extension to support the old partial() concept.
+
 ## Error handling middleware
 
   .. todo
