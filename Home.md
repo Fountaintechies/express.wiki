@@ -27,6 +27,7 @@ Template engines that are Express compliant out of the box.
 
 ## Frameworks built with Express
 
+  - [Locomotive](http://locomotivejs.org/) -- Effective web development for Node.js. Inspired by Ruby on Rails.
   - [RailwayJS](http://railwayjs.com/) -- High-level MVC framework inspired by RoR
   - [Calipso](https://github.com/cliftonc/calipso) -- A Content Management System based on Express & Mongoose
   - [Bones](https://github.com/developmentseed/bones) -- A client/server application framework built with Express & Backbone
