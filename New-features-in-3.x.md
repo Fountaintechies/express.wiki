@@ -4,8 +4,13 @@
   - `app.locals.use(callback)` view-specific parallel middleware to expose dynamic local variables
   - `app.render(name[, options], callback)` to render app-level views
 
+## Settings
+
+  - `trust proxy` setting enables the use of "X-Forwarded-Proto" for `req.protocol` and `res.redirect` url construction
+
 ## Request
 
+  - `req.protocol` returns the protocol string "http" or "https" (supports X-Forwarded-Proto via `trust proxy` setting)
   - `req.get(field)` gets a request header field value (`req.get('Host')`)
   - `req.accepts(type)` improved
   - `req.accepted` array of parsed __Accept__ values sorted by quality
