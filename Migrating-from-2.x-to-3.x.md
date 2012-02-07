@@ -15,6 +15,8 @@
  
 ## Changed
 
+  - `req.header(field[, defaultValue])` replaced by `req.get(field)`
+  - `res.header(field[, value])` replaced by `res.set(field, value)` / `res.get(field)`
   - `res.send(body[, code])` is now `res.send([code,] body)`
   - `res.redirect(url[, code])` is now `res.redirect([code,] url)`
   - `res.json(obj[, code])` is now `res.json([code,] obj)`
