@@ -6,6 +6,7 @@
 
 ## Request
 
+  - `req.get(field)` gets a request header field value (`req.get('Host')`)
   - `req.accepts(type)` improved
   - `req.accepted` array of parsed __Accept__ values sorted by quality
   - `req.acceptsCharset(charset)` added 
@@ -16,6 +17,8 @@
 
 ## Response
 
+  - `res.get(field)` gets a response header field value (`res.get('Content-Length')`)
+  - `res.set(field, value)` sets a response header field (`res.set('Content-Length', n)`)
   - `res.cache(str[, options])` Cache-Control helper
   - `res.signedCookie()` set a signed cookie
   - `res.set(field, value)` set field value
