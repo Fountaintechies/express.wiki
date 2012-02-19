@@ -19,7 +19,7 @@ Template engines that are Express compliant out of the box.
  - [Haml.js](http://github.com/visionmedia/haml.js) -- Haml implementation
  - [EJS](http://github.com/visionmedia/ejs) -- Embedded JavaScript template engine
  - [hbs](http://github.com/donpark/hbs) -- adaptor for Handlebars.js, an extension of Mustache.js template engine
- - [hulk-hogan](https://github.com/quangv/hulk-hogan) -- adaptor for Hogan.js (Mustache), with native support for Partials
+ - [hulk-hogan](https://github.com/quangv/hulk-hogan) -- adaptor for [Hogan.js](https://github.com/twitter/hogan.js) (Mustache), with native support for Partials
  - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
  - [swig](https://github.com/paularmstrong/swig) -- ast, Django-like template engine
  - [whiskers](https://github.com/gsf/whiskers.js) -- small, fast, mustachioed
