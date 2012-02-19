@@ -21,6 +21,8 @@
   - `req.acceptsLanguage(lang)` added
   - `req.acceptedLanguages` array of parsed __Accept-Language__ values sorted by quality
   - `req.signedCookies` object containing signed cookies
+  - `req.stale` to see if a request is stale (based on ETag/Last-Modified)
+  - `req.fresh` to compliment `req.stale`
 
 ## Response
 
@@ -32,4 +34,5 @@
   - `res.set(obj)` set several field values
   - `res.type(path)` alias of previous `res.contentType(path)`
   - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
+  - `res.respondTo(types)` to format responses based on qvalue-sorted Accept
   - JSON cookie support
