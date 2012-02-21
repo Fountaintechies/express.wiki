@@ -21,7 +21,7 @@ Template engines that are Express compliant out of the box.
  - [hbs](http://github.com/donpark/hbs) -- adaptor for Handlebars.js, an extension of Mustache.js template engine
  - [hulk-hogan](https://github.com/quangv/hulk-hogan) -- adaptor for Twitter's [Hogan.js](http://twitter.github.com/hogan.js/) (Mustache sytax), with support for Partials
  - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
- - [swig](https://github.com/paularmstrong/swig) -- ast, Django-like template engine
+ - [swig](https://github.com/paularmstrong/swig) -- fast, Django-like template engine
  - [whiskers](https://github.com/gsf/whiskers.js) -- small, fast, mustachioed
 
  The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
