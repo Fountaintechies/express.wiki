@@ -2,7 +2,7 @@
 
   - `res.render()` "status" option (use `res.statusCode=`)
   - `res.render()` "charset" option (use `res.charset=`)
-  - `app.dynamicHelpers()` (use `app.locals.use(callback)`)
+  - `app.dynamicHelpers()` (use `app.locals.use(callback)`) see example below.
   - `app.helpers()` (use `app.locals`)
   - the concept of a "layout" (template engine specific now)
   - `partial()` (template engine specific)
@@ -12,7 +12,30 @@
   - `req.isXMLHttpRequest` (use `req.xhr`)
   - `app.error()` (use middleware with (err, req, res, next))
   - `req.flash()` (just use sessions: `req.session.messages = ['foo']` etc)
- 
+
+### Dynamic Helpers Example
+
+Express 2x 
+
+```
+app.dynamicHelpers({
+  session: function(req, res){
+    return req.session;
+  }
+});
+```
+
+Express 3x
+
+```
+app.locals.use(function(req, res, done) {
+  process.nextTick(function() {
+    res.locals.session = req.session;
+    return done();
+  });
+});
+```
+
 ## Changed
 
   - `req.header(field[, defaultValue])` replaced by `req.get(field)`
@@ -103,3 +126,4 @@ app.engine('md', function(path, options, fn){
 ## App- & Request-level local variables
 
  .. todo
+
