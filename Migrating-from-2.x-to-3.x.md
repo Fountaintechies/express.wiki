@@ -29,10 +29,8 @@ Express 3x
 
 ```
 app.locals.use(function(req, res, done) {
-  process.nextTick(function() {
-    res.locals.session = req.session;
-    return done();
-  });
+  res.locals.session = req.session;
+  return done();
 });
 ```
 
