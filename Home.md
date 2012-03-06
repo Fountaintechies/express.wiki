@@ -18,8 +18,8 @@ Template engines that are Express compliant out of the box.
  - [Jade](http://github.com/visionmedia/jade) -- Haml inspired template engine
  - [Haml.js](http://github.com/visionmedia/haml.js) -- Haml implementation
  - [EJS](http://github.com/visionmedia/ejs) -- Embedded JavaScript template engine
- - [hbs](http://github.com/donpark/hbs) -- adaptor for Handlebars.js, an extension of Mustache.js template engine
- - [hulk-hogan](https://github.com/quangv/hulk-hogan) -- adaptor for Twitter's [Hogan.js](http://twitter.github.com/hogan.js/) (Mustache sytax), with support for Partials
+ - [hbs](http://github.com/donpark/hbs) -- adapter for Handlebars.js, an extension of Mustache.js template engine
+ - [hulk-hogan](https://github.com/quangv/hulk-hogan) -- adapter for Twitter's [Hogan.js](http://twitter.github.com/hogan.js/) (Mustache syntax), with support for Partials
  - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
  - [swig](https://github.com/paularmstrong/swig) -- fast, Django-like template engine
  - [whiskers](https://github.com/gsf/whiskers.js) -- small, fast, mustachioed
@@ -31,7 +31,7 @@ Template engines that are Express compliant out of the box.
   - [Locomotive](http://locomotivejs.org/) -- Effective web development for Node.js. Inspired by Ruby on Rails.
   - [RailwayJS](http://railwayjs.com/) -- High-level MVC framework inspired by RoR
   - [Calipso](https://github.com/cliftonc/calipso) -- A Content Management System based on Express & Mongoose
-  - [Derby](http://derbyjs.com/) -- A realtime, collaborative application framework
+  - [Derby](http://derbyjs.com/) -- A real-time, collaborative application framework
   - [Bones](https://github.com/developmentseed/bones) -- A client/server application framework built with Express & Backbone
   - [backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio) -- Boilerplate app supplying backbone, mongoose, and socket.io
   - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
