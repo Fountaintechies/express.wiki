@@ -30,7 +30,15 @@ Express 3x
 ```
 app.locals.use(function(req, res, done) {
   res.locals.session = req.session;
-  return done();
+  done();
+});
+```
+
+or since we don't need async in this case:
+
+```
+app.locals.use(function(req, res) {
+  res.locals.session = req.session;
 });
 ```
 
@@ -124,4 +132,3 @@ app.engine('md', function(path, options, fn){
 ## App- & Request-level local variables
 
  .. todo
-
