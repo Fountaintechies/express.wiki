@@ -34,11 +34,26 @@ app.locals.use(function(req, res, done) {
 });
 ```
 
-or since we don't need async in this case:
+Or since we don't need async in this case:
 
 ```
 app.locals.use(function(req, res) {
   res.locals.session = req.session;
+});
+```
+
+This is more powerful, not only because we now have async support, you can define
+several locals using the same resource. The following contrived example would expose
+`name` and `email` to views.
+
+```
+app.locals.use(function(req, res, done){
+  User.get(id, function(err, user){
+    if (err) return done(err);
+    res.locals.name = user.name;
+    res.locals.email = user.email;
+    done();
+  });
 });
 ```
 
