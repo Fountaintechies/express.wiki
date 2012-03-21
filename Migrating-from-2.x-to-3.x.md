@@ -17,7 +17,7 @@
 
 Express 2x 
 
-```
+```js
 app.dynamicHelpers({
   session: function(req, res){
     return req.session;
@@ -27,7 +27,7 @@ app.dynamicHelpers({
 
 Express 3x
 
-```
+```js
 app.locals.use(function(req, res, done) {
   res.locals.session = req.session;
   done();
@@ -36,7 +36,7 @@ app.locals.use(function(req, res, done) {
 
 Or since we don't need async in this case:
 
-```
+```js
 app.locals.use(function(req, res) {
   res.locals.session = req.session;
 });
