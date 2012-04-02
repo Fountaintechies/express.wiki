@@ -37,6 +37,7 @@ Template engines that are Express compliant out of the box.
   - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
   - [Matador](https://github.com/Obvious/matador) -- MVC framework by the guys at Twitter
   - [Lemmy](https://github.com/rock-n-code/lemmy) -- 49% Motherfucker | 51% Son of a Bitch Node.js + Express + Mocha flexible project boilerplate for Javascript/Coffee-Script coders written in Makefile.
+  - [Mojito](https://github.com/yahoo/mojito) -- Yahoo's MVC framework
 
 ## Middleware
 
