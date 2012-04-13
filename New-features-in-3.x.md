@@ -35,4 +35,4 @@
   - `res.type(path)` alias of previous `res.contentType(path)`, allows `res.type('json')`, `res.type('application/x-whatever')`
   - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
   - `res.respondTo(types)` to format responses based on qvalue-sorted Accept
-  - JSON cookie support
+  - JSON cookie support (`res.cookie('cart', { ids: [1,2,3] })`, `req.cookies.cart.ids`)
