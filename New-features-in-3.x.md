@@ -15,6 +15,7 @@
   - `req.protocol` returns the protocol string "http" or "https" (supports X-Forwarded-Proto via `trust proxy` setting)
   - `req.get(field)` gets a request header field value (`req.get('Host')`)
   - `req.accepts(type)` improved
+  - `req.accepts(types)` added, returns the most viable type
   - `req.accepted` array of parsed __Accept__ values sorted by quality
   - `req.acceptsCharset(charset)` added 
   - `req.acceptedCharsets` array of parsed __Accept-Charset__ values sorted by quality
@@ -36,3 +37,4 @@
   - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
   - `res.respondTo(types)` to format responses based on qvalue-sorted Accept
   - JSON cookie support (`res.cookie('cart', { ids: [1,2,3] })`, `req.cookies.cart.ids`)
+  - `res.format(obj)` for content-negotiation
