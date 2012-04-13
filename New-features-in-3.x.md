@@ -32,7 +32,7 @@
   - `res.signedCookie()` set a signed cookie
   - `res.set(field, value)` set field value
   - `res.set(obj)` set several field values
-  - `res.type(path)` alias of previous `res.contentType(path)`
+  - `res.type(path)` alias of previous `res.contentType(path)`, allows `res.type('json')`, `res.type('application/x-whatever')`
   - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
   - `res.respondTo(types)` to format responses based on qvalue-sorted Accept
   - JSON cookie support
