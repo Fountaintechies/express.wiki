@@ -29,7 +29,6 @@
 
   - `res.get(field)` gets a response header field value (`res.get('Content-Length')`)
   - `res.set(field, value)` sets a response header field (`res.set('Content-Length', n)`)
-  - `res.cache(str[, options])` Cache-Control helper
   - `res.signedCookie()` set a signed cookie
   - `res.set(field, value)` set field value
   - `res.set(obj)` set several field values
