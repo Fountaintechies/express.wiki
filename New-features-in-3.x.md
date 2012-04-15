@@ -1,8 +1,17 @@
+## Express
+
+  - `express.application` prototype
+  - `express.request` prototype
+  - `express.response` prototype
+
 ## Application
 
   - `app.head()` support
+  - `app.locals` object (`app.locals.foo = 'bar'`)
+  - `app.locals(obj)` (`app.locals({ foo: 'bar', bar: 'baz')`)
   - `app.locals.use(callback)` view-specific parallel middleware to expose dynamic local variables
   - `app.render(name[, options], callback)` to render app-level views
+  - `app.engine(ext, callback)` to map template engines
 
 ## Settings
 
@@ -31,11 +40,14 @@
 
   - `res.get(field)` gets a response header field value (`res.get('Content-Length')`)
   - `res.set(field, value)` sets a response header field (`res.set('Content-Length', n)`)
-  - `res.signedCookie()` set a signed cookie
-  - `res.set(field, value)` set field value
   - `res.set(obj)` set several field values
+  - `res.signedCookie()` set a signed cookie
   - `res.type(path)` alias of previous `res.contentType(path)`, allows `res.type('json')`, `res.type('application/x-whatever')`
   - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
   - `res.format(obj)` to format responses based on qvalue-sorted Accept
   - JSON cookie support (`res.cookie('cart', { ids: [1,2,3] })`, `req.cookies.cart.ids`)
   - `res.format(obj)` for content-negotiation
+  - `res.locals` object (`res.locals.foo = 'bar'`)
+  - `res.locals(obj)` (`res.locals({ foo: 'bar', bar: 'baz')`)
+  - `res.redirect()` X-Forwarded-Proto support
+  - `res.redirect()` relative support (`res.redirect('../new');`)
