@@ -39,6 +39,7 @@ Template engines that are Express compliant out of the box.
   - [Lemmy](https://github.com/rock-n-code/lemmy) -- 49% Motherfucker | 51% Son of a Bitch Node.js + Express + Mocha flexible project boilerplate for Javascript/Coffee-Script coders written in Makefile.
   - [Mojito](https://github.com/yahoo/mojito) -- Yahoo's MVC framework
   - [Tower.js](http://towerjs.org/) -- Full Stack Web Framework for Node.js and the Browser. Modeled after Ruby on Rails. Built for the client and server from the ground up.
+  - [base12](https://github.com/Skookum/base12) -- a [12factor.net](http://12factor.net) web app platform for node.js, built on express 3. Ported from [Skookum Digital Works](http://skookum.com) 2-year evolved boilerplate.
 
 ## Middleware
 
