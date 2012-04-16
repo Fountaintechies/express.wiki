@@ -1,6 +1,6 @@
 ## Removed
 
-  - `res.render()` "status" option (use `res.statusCode=`)
+  - `res.render()` "status" option (use node's `res.statusCode=` or `res.status(code).render(...)`)
   - `res.render()` "charset" option (use `res.charset=`)
   - `app.dynamicHelpers()` (use `app.locals.use(callback)`) see example below.
   - `app.helpers()` (use `app.locals`)
@@ -59,8 +59,8 @@ app.locals.use(function(req, res, done){
 
 ## Changed
 
-  - `req.header(field[, defaultValue])` replaced by `req.get(field)`
-  - `res.header(field[, value])` replaced by `res.set(field, value)` / `res.get(field)`
+  - `req.header(field[, defaultValue])` replaced by `req.get(field)` (remains for BC)
+  - `res.header(field[, value])` replaced by `res.set(field, value)` / `res.get(field)` (remains for BC)
   - `res.send(body[, code])` is now `res.send([code,] body)`
   - `res.redirect(url[, code])` is now `res.redirect([code,] url)`
   - `res.json(obj[, code])` is now `res.json([code,] obj)`
@@ -138,7 +138,7 @@ app.engine('md', function(path, options, fn){
 
  This also enables template engines to supply their own means of inheritance, for example later releases of Jade provide Django-inspired template inheritance, where the view being rendered specifies the layout it wants to extend. For an example of this using the Jade engine visit http://www.devthought.com/code/use-jade-blocks-not-layouts/
 
- Post-release we may end up building an Express extension to support the old partial() concept.
+ Post-release we may end up building an Express extension to support the old `partial()` concept.
 
 ## Error handling middleware
 
