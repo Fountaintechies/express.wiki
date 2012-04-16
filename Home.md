@@ -27,6 +27,7 @@ Template engines that are Express compliant out of the box.
  The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
 ## Frameworks built with Express
+  - [base12](https://github.com/Skookum/base12) -- a [12factor.net](http://12factor.net) web app platform for node.js, built on express 3. Ported from [Skookum Digital Works](http://skookum.com) 2-year evolved boilerplate.
   - [Monorail.js](https://github.com/runexec/Monorail.js) -- Ultra lightweight MVC framework for Node.js 
   - [Locomotive](http://locomotivejs.org/) -- Effective web development for Node.js. Inspired by Ruby on Rails.
   - [RailwayJS](http://railwayjs.com/) -- High-level MVC framework inspired by RoR
@@ -39,7 +40,6 @@ Template engines that are Express compliant out of the box.
   - [Lemmy](https://github.com/rock-n-code/lemmy) -- 49% Motherfucker | 51% Son of a Bitch Node.js + Express + Mocha flexible project boilerplate for Javascript/Coffee-Script coders written in Makefile.
   - [Mojito](https://github.com/yahoo/mojito) -- Yahoo's MVC framework
   - [Tower.js](http://towerjs.org/) -- Full Stack Web Framework for Node.js and the Browser. Modeled after Ruby on Rails. Built for the client and server from the ground up.
-  - [base12](https://github.com/Skookum/base12) -- a [12factor.net](http://12factor.net) web app platform for node.js, built on express 3. Ported from [Skookum Digital Works](http://skookum.com) 2-year evolved boilerplate.
 
 ## Middleware
 
