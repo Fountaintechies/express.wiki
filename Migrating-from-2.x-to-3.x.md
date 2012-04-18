@@ -59,8 +59,8 @@ app.locals.use(function(req, res, done){
 
 ## Changed
 
-  - `req.header(field[, defaultValue])` replaced by `req.get(field)` (remains for BC)
-  - `res.header(field[, value])` replaced by `res.set(field, value)` / `res.get(field)` (remains for BC)
+  - `req.header(field[, defaultValue])` replaced by `req.get(field)` (remains for backwards compatibility)
+  - `res.header(field[, value])` replaced by `res.set(field, value)` / `res.get(field)` (remains for backwards compatibility)
   - `res.send(body[, code])` is now `res.send([code,] body)`
   - `res.redirect(url[, code])` is now `res.redirect([code,] url)`
   - `res.json(obj[, code])` is now `res.json([code,] obj)`
