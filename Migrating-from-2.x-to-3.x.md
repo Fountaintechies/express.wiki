@@ -67,7 +67,7 @@ app.locals.use(function(req, res, done){
   - `res.json(obj[, code])` is now `res.json([code,] obj)`
   - renamed `app.register()` to `app.engine()`
   - template engine compliance from `engine.compile(str, options) => Function` to `engine.__express(filename, options, callback)`
-  - `express.createServer()` is now simply `express()`
+  - `express.createServer()` is now simply `express()` (but remains for BC)
 
 ## Application function
 
