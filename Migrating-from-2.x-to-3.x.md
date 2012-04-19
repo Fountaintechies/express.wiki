@@ -72,7 +72,7 @@ app.locals.use(function(req, res, done){
 
  The return value of `express()` is a JavaScript `Function`, encapsulating everything
  that makes an Express app tick. This means you can easily setup HTTP and HTTPS versions
- of your application by passing it to node's `http.createServer()`:
+ of your application by passing it to node's `http.createServer()` and `https.createServer()`:
 
 ```js
 ...
