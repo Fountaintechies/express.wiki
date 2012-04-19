@@ -12,6 +12,7 @@
   - `req.isXMLHttpRequest` (use `req.xhr`)
   - `app.error()` (use middleware with (err, req, res, next))
   - `req.flash()` (just use sessions: `req.session.messages = ['foo']` etc)
+    - [connect-flash](https://github.com/jaredhanson/connect-flash) can be used as middleware to provide req.flash()
 
 ### Dynamic Helpers Example
 
