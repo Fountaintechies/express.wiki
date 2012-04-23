@@ -79,7 +79,7 @@ app.locals.use(function(req, res, done){
 ...
 var app = express();
 http.createServer(app).listen(80);
-http.createServer(options, app).listen(443);
+https.createServer(options, app).listen(443);
 ```
 
  For convenience, and smaller applications the `app.listen()` method takes the same arguments,
