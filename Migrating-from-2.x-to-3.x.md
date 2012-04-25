@@ -2,6 +2,7 @@
 
   - `res.render()` "status" option (use node's `res.statusCode=` or `res.status(code).render(...)`)
   - `res.render()` "charset" option (use `res.charset=`)
+  - `res.local(name, value)` (use `res.locals` instead)
   - `app.dynamicHelpers()` (use `app.locals.use(callback)`) see example below.
   - `app.helpers()` (use `app.locals`)
   - the concept of a "layout" (template engine specific now)
