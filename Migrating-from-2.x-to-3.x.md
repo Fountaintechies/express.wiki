@@ -68,6 +68,7 @@ app.locals.use(function(req, res, done){
   - renamed `app.register()` to `app.engine()`
   - template engine compliance from `engine.compile(str, options) => Function` to `engine.__express(filename, options, callback)`
   - `express.createServer()` is now simply `express()` (but remains for BC)
+  - Use `express.cookieParser('secret')` instead of passing the secret to the `express.session()` middleware. The 'secret' option in the `express.session()` middleware has been removed.
 
 ## Application function
 
