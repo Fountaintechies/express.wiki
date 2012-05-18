@@ -145,7 +145,35 @@ app.engine('md', function(path, options, fn){
 
 ## Error handling middleware
 
-  .. todo
+  The `app.error(callback)` method in 2.x was effectively the same as the following:
+
+```js
+app.error = function(fn){
+  this.use(function(err, req, res, next){
+    fn.apply(this, arguments);
+  });
+};
+```
+
+ The reason for this is that Connect differentiates between "regular" middleware,
+and "error-handling" middleware via the `fn.length`. A regular middleware has a `fn.length`
+of `<= 3`, aka `(req, res, next)`, whereas error-handling middleware must have exactly `4` `(err, req, res, next)`. So the reason 2.x wrapped this functionality was to simply provide a bit of sugar on-top of this
+API making the parameters optional.
+
+ In short all you need to do to "catch" these errors that are passed along is to define another middleware, but with `4` arguments. Note that this middleware should be defined _below_ all the others, so that they may invoke `next(err)` in order to pass an error to it like so:
+
+```js
+app.use(express.bodyParser())
+app.use(express.cookieParser())
+app.use(express.session())
+app.use(app.router) // the router itself (app.get(), app.put() etc)
+app.use(function(err, req, res, next){
+  // if an error occurs Connect will pass it down
+  // through these "error-handling" middleware
+  // allowing you to respond however you like
+  res.send(500, { error: 'Sorry something bad happened!' });
+})
+``` 
 
 ## App- & Request-level local variables
 
