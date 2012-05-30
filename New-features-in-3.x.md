@@ -35,17 +35,19 @@
   - `req.signedCookies` object containing signed cookies
   - `req.stale` to see if a request is stale (based on ETag/Last-Modified)
   - `req.fresh` to compliment `req.stale`
+  - `req.ips` to return an array of X-Forwarded-For values when "trust proxy" is enabled
+  - `req.ip` return the upstream addr in `req.ips` or `req.connection.remoteAddress`
 
 ## Response
 
   - `res.get(field)` gets a response header field value (`res.get('Content-Length')`)
   - `res.set(field, value)` sets a response header field (`res.set('Content-Length', n)`)
   - `res.set(obj)` set several field values
-  - `res.signedCookie()` set a signed cookie
   - `res.type(path)` alias of previous `res.contentType(path)`, allows `res.type('json')`, `res.type('application/x-whatever')`
   - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
   - `res.format(obj)` to format responses based on qvalue-sorted Accept
   - JSON cookie support (`res.cookie('cart', { ids: [1,2,3] })`, `req.cookies.cart.ids`)
+  - signed cookie support (`res.cookie(name, value, { signed: true })`)
   - `res.format(obj)` for content-negotiation
   - `res.locals` object (`res.locals.foo = 'bar'`)
   - `res.locals(obj)` (`res.locals({ foo: 'bar', bar: 'baz')`)
