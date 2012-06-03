@@ -24,6 +24,7 @@ Template engines that are Express compliant out of the box.
  - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
  - [swig](https://github.com/paularmstrong/swig) -- fast, Django-like template engine
  - [whiskers](https://github.com/gsf/whiskers.js) -- small, fast, mustachioed
+ - [Blade](https://github.com/bminer/node-blade) -- HTML Template Compiler, inspired by Jade & Haml
 
  The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
