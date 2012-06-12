@@ -44,7 +44,6 @@
   - `res.set(field, value)` sets a response header field (`res.set('Content-Length', n)`)
   - `res.set(obj)` set several field values
   - `res.type(path)` alias of previous `res.contentType(path)`, allows `res.type('json')`, `res.type('application/x-whatever')`
-  - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
   - `res.format(obj)` to format responses based on qvalue-sorted Accept
   - JSON cookie support (`res.cookie('cart', { ids: [1,2,3] })`, `req.cookies.cart.ids`)
   - signed cookie support (`res.cookie(name, value, { signed: true })`)
@@ -52,4 +51,4 @@
   - `res.locals` object (`res.locals.foo = 'bar'`)
   - `res.locals(obj)` (`res.locals({ foo: 'bar', bar: 'baz')`)
   - `res.redirect()` X-Forwarded-Proto support
-  - `res.redirect()` relative support (`res.redirect('../new');`)
+  - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
