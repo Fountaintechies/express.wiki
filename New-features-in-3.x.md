@@ -50,5 +50,6 @@
   - `res.format(obj)` for content-negotiation
   - `res.locals` object (`res.locals.foo = 'bar'`)
   - `res.locals(obj)` (`res.locals({ foo: 'bar', bar: 'baz')`)
+  - `res.locals.use(callback)` response-specific parallel middleware to expose dynamic local variables
   - `res.redirect()` X-Forwarded-Proto support
   - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
