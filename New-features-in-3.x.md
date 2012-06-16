@@ -34,7 +34,7 @@
   - `req.acceptedLanguages` array of parsed __Accept-Language__ values sorted by quality
   - `req.signedCookies` object containing signed cookies
   - `req.stale` to see if a request is stale (based on ETag/Last-Modified)
-  - `req.fresh` to compliment `req.stale`
+  - `req.fresh` to complement `req.stale`
   - `req.ips` to return an array of X-Forwarded-For values when "trust proxy" is enabled
   - `req.ip` return the upstream addr in `req.ips` or `req.connection.remoteAddress`
 
