@@ -37,6 +37,7 @@
   - `req.fresh` to complement `req.stale`
   - `req.ips` to return an array of X-Forwarded-For values when "trust proxy" is enabled
   - `req.ip` return the upstream addr in `req.ips` or `req.connection.remoteAddress`
+  - `req.range(size)` parses the Range header field
 
 ## Response
 
