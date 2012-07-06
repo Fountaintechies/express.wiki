@@ -2,8 +2,8 @@
 
   - `res.render()` "status" option (use node's `res.statusCode=` or `res.status(code).render(...)`)
   - `res.render()` "charset" option (use `res.charset=`)
-  - `res.local(name, value)` (use `res.locals` instead)
-  - `app.dynamicHelpers()` (use `app.locals.use(callback)`) see example below.
+  - `res.local(name, value)` (use `res.locals.name = value` or `res.locals({ name: value })` instead)
+  - `app.dynamicHelpers()` (use middleware + `res.locals`)
   - `app.helpers()` (use `app.locals`)
   - the concept of a "layout" (template engine specific now)
   - `partial()` (template engine specific)
@@ -14,50 +14,6 @@
   - `app.error()` (use middleware with (err, req, res, next))
   - `req.flash()` (just use sessions: `req.session.messages = ['foo']` etc)
     - [connect-flash](https://github.com/jaredhanson/connect-flash) can be used as middleware to provide req.flash()
-
-### Dynamic Helpers Example
-
-Express 2x 
-
-```js
-app.dynamicHelpers({
-  session: function(req, res){
-    return req.session;
-  }
-});
-```
-
-Express 3x
-
-```js
-app.locals.use(function(req, res, done) {
-  res.locals.session = req.session;
-  done();
-});
-```
-
-Or since we don't need async in this case:
-
-```js
-app.locals.use(function(req, res) {
-  res.locals.session = req.session;
-});
-```
-
-This is more powerful, not only because we now have async support, you can define
-several locals using the same resource. The following contrived example would expose
-`name` and `email` to views.
-
-```
-app.locals.use(function(req, res, done){
-  User.get(id, function(err, user){
-    if (err) return done(err);
-    res.locals.name = user.name;
-    res.locals.email = user.email;
-    done();
-  });
-});
-```
 
 ## Changed
 
