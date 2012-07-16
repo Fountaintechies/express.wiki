@@ -57,6 +57,10 @@ var app = express()
 http.createServer(app).listen(3000);
 ```
 
+This however means that methods that are on node's `http.Server.prototype` are no longer
+present on `app`, for example `app.address()` must now be called on the server returned by `app.listen()`
+or the one you have wrapped with `http.createServer(app)`.
+
 ## Template engine integration
 
  Express 2x template engine compatibility required the following module export:
