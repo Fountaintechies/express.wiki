@@ -27,6 +27,11 @@
   - `express.createServer()` is now simply `express()` (but remains for BC)
   - Use `express.cookieParser('secret')` instead of passing the secret to the `express.session()` middleware. The 'secret' option in the `express.session()` middleware has been removed.
 
+## View options
+
+  The "view options" setting is no longer necessary, `app.locals` are the local variables
+  merged with `res.render()`'s, so `app.locals.pretty = true` is the same as passing `res.render(view, { pretty: true })`.
+
 ## Application function
 
  The return value of `express()` is a JavaScript `Function`, encapsulating everything
