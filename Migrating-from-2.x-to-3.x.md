@@ -67,7 +67,7 @@ This however means that methods that are on node's `http.Server.prototype` are n
 present on `app`, for example `app.address()` must now be called on the server returned by `app.listen()`
 or the one you have wrapped with `http.createServer(app)`.
 
-## Socket.IO compability
+## Socket.IO compatibility
 
 Socket.IO's `.listen()` method takes an `http.Server` instance as an argument. As of 3.x, the return value of `express()` is not an `http.Server` instance. (See the **Application function** section above.) To get Socket.IO working with Express 3.x, make sure you manually create and pass your `http.Server` instance to Socket.IO's `.listen()` method.
 
