@@ -11,6 +11,7 @@ Misc modules that extend Express or provide useful utilities.
  - [Express Configuration](http://github.com/visionmedia/express-configuration) -- Async configuration
  - [Express Resource](http://github.com/visionmedia/express-resource) -- Resourceful routing
  -  [Express Helpers](https://github.com/masahiroh/express-helpers) -- Misc view helpers for Express
+ -  [Express JSONP](https://github.com/tehlulz/jsonp) -- JSONP and JSON fallbacks for cross domain AJAX
 
 ## Template Engines
 
