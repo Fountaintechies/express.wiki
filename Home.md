@@ -45,5 +45,5 @@ Template engines that are Express compliant out of the box.
 
 ## Middleware
 
-Visit the [Connect](https://github.com/senchalabs/connect/wiki) wiki for middleware.
-[Flashify](https://github.com/tehlulz/flashify) for rails type notifications
+  - Visit the [Connect](https://github.com/senchalabs/connect/wiki) wiki for middleware.
+  - [Flashify](https://github.com/tehlulz/flashify) for rails type notifications
