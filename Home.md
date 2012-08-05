@@ -26,6 +26,7 @@ Template engines that are Express compliant out of the box.
  - [swig](https://github.com/paularmstrong/swig) -- fast, Django-like template engine
  - [whiskers](https://github.com/gsf/whiskers.js) -- small, fast, mustachioed
  - [Blade](https://github.com/bminer/node-blade) -- HTML Template Compiler, inspired by Jade & Haml
+ - [Haml-Coffee](https://github.com/netzpirat/haml-coffee) -- Haml templates where you can write inline CoffeeScript.
 
  The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
