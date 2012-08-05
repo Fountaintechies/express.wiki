@@ -8,7 +8,7 @@
 
   - `app.head()` support
   - `app.locals` object (`app.locals.foo = 'bar'`)
-  - `app.locals(obj)` (`app.locals({ foo: 'bar', bar: 'baz')`)
+  - `app.locals(obj)` (`app.locals({ foo: 'bar', bar: 'baz'})`)
   - `app.render(name[, options], callback)` to render app-level views
   - `app.engine(ext, callback)` to map template engines
 
