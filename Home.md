@@ -27,6 +27,7 @@ Template engines that are Express compliant out of the box.
  - [whiskers](https://github.com/gsf/whiskers.js) -- small, fast, mustachioed
  - [Blade](https://github.com/bminer/node-blade) -- HTML Template Compiler, inspired by Jade & Haml
  - [Haml-Coffee](https://github.com/netzpirat/haml-coffee) -- Haml templates where you can write inline CoffeeScript.
+ - [Webfiller](https://github.com/haraldrudell/webfiller) -- plain-html5 dual-side rendering, self-configuring routes, organized source tree, 100% js.
 
  The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
