@@ -12,6 +12,7 @@ Misc modules that extend Express or provide useful utilities.
  - [Express Resource](http://github.com/visionmedia/express-resource) -- Resourceful routing
  -  [Express Helpers](https://github.com/masahiroh/express-helpers) -- Misc view helpers for Express
  -  [Express JSONP](https://github.com/tehlulz/jsonp) -- JSONP and JSON fallbacks for cross domain AJAX
+ -  [Express Load](https://github.com/jarradseers/express-load) -- Autoload scripts (routes, models, controllers...) into application instance for large Express applications
 
 ## Template Engines
 
