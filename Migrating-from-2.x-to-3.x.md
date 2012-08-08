@@ -73,7 +73,7 @@ Socket.IO's `.listen()` method takes an `http.Server` instance as an argument. A
 
 ```js
 var app = express()
-  , http = require('http');
+  , http = require('http')
   , server = http.createServer(app)
   , io = require('socket.io').listen(server);
 
