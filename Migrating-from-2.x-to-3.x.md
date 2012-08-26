@@ -122,6 +122,8 @@ app.engine('md', function(path, options, fn){
 
  Post-release we may end up building an Express extension to support the old `partial()` concept.
 
+ To get back layout functionality with EJS you can use [express-partials](https://github.com/publicclass/express-partials) or [ejs-locals](https://github.com/RandomEtc/ejs-locals).
+
 ## Error handling middleware
 
   The `app.error(callback)` method in 2.x was effectively the same as the following:
