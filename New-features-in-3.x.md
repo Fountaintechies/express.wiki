@@ -17,7 +17,6 @@
   - `trust proxy` setting enables the use of "X-Forwarded-Proto" for `req.protocol` and `res.redirect` url construction
   - `json spaces` setting enables the developer to decide if `res.json()` responds with nicely formatted JSON or compact json (this value is passed to `JSON.stringify()`)
   - `json replacer` setting is a callback which is passed to `JSON.stringify()` in `res.json()` allowing you to manipulate and filter the JSON response
-  - `jsonp callback` is now enabled by default
 
 ## Request
 
@@ -53,3 +52,4 @@
   - `res.redirect()` X-Forwarded-Proto support
   - `res.redirect()` relative support (`res.redirect('../new')`, `res.redirect('./edit')`, etc)
   - `res.links(obj)` set the "Link" header field with the given links
+  - `res.jsonp([status], obj)` was added for explicit JSONP support
