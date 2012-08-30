@@ -14,6 +14,7 @@
   - `app.error()` (use middleware with (err, req, res, next))
   - `req.flash()` (just use sessions: `req.session.messages = ['foo']` or similar)
   - [connect-flash](https://github.com/jaredhanson/connect-flash) can be used as middleware to provide req.flash()
+  - the `jsonp callback` setting was removed (use `res.jsonp()`)
 
 ## Changed
 
@@ -21,7 +22,6 @@
   - `res.header(field[, value])` replaced by `res.set(field, value)` / `res.get(field)` (remains for backwards compatibility)
   - `res.send(body[, code])` is now `res.send([code,] body)`
   - `res.redirect(url[, code])` is now `res.redirect([code,] url)`
-  - `res.json(obj[, code])` is now `res.json([code,] obj)`
   - renamed `app.register()` to `app.engine()`
   - template engine compliance from `engine.compile(str, options) => Function` to `engine.__express(filename, options, callback)`
   - `express.createServer()` is now simply `express()` (but remains for BC). 
