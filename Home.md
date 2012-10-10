@@ -41,12 +41,16 @@ Template engines that are Express compliant out of the box.
   - [Calipso](https://github.com/cliftonc/calipso) -- A Content Management System based on Express & Mongoose
   - [Derby](http://derbyjs.com/) -- A real-time, collaborative application framework
   - [Bones](https://github.com/developmentseed/bones) -- A client/server application framework built with Express & Backbone
-  - [backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio) -- Boilerplate app supplying backbone, mongoose, and socket.io
-  - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
   - [Matador](https://github.com/Obvious/matador) -- MVC framework by the guys at Twitter
   - [Lemmy](https://github.com/rock-n-code/lemmy) -- 49% Motherfucker | 51% Son of a Bitch Node.js + Express + Mocha flexible project boilerplate for Javascript/Coffee-Script coders written in Makefile.
   - [Mojito](https://github.com/yahoo/mojito) -- Yahoo's MVC framework
   - [Tower.js](http://towerjs.org/) -- Full Stack Web Framework for Node.js and the Browser. Modeled after Ruby on Rails. Built for the client and server from the ground up.
+
+## Boilerplate
+
+  - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
+  - [express-site-template](https://github.com/langpavel/node-express-site-template) -- jade, stylus, sessions with redis
+  - [backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio) -- Boilerplate app supplying backbone, mongoose, and socket.io
 
 ## Middleware
 
