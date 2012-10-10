@@ -7,9 +7,10 @@ $ npm install eson --save
 Then require `eson` and select a configuration file based on the __NODE_ENV__ environment variable, defaulting to "development":
 
 ```js
+var express = require('express');
+var app = express();
 var eson = require('eson');
-var env = process.env.NODE_ENV || 'development';
-var file = __dirname + '/config/' + env + '.json';
+var file = __dirname + '/config/' + app.get('env') + '.json';
 ```
 
  The `file` variable will then contain a path to `./config/development.json`, `./config/production.json` etcetera. Two plugins are used here, `.env()` to read config from environment variables, and `.args()` to read from ARGV.
