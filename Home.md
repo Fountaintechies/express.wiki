@@ -46,7 +46,7 @@ Template engines that are Express compliant out of the box.
   - [Mojito](https://github.com/yahoo/mojito) -- Yahoo's MVC framework
   - [Tower.js](http://towerjs.org/) -- Full Stack Web Framework for Node.js and the Browser. Modeled after Ruby on Rails. Built for the client and server from the ground up.
   - [Railway-routes](https://github.com/1602/railway-routes) -- Low level library for generating Rails-style routes.
-  - [Chungking](https://github.com/olalonde/chungking) -- Low level library for using Controllers with Express.
+  - [Chungking](https://github.com/olalonde/chungking) -- Low level library for using Rails-style controllers with Express.
 
 ## Boilerplate
 
