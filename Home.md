@@ -47,7 +47,7 @@ Template engines that are Express compliant out of the box.
   - [Tower.js](http://towerjs.org/) -- Full Stack Web Framework for Node.js and the Browser. Modeled after Ruby on Rails. Built for the client and server from the ground up.
   - [Railway-routes](https://github.com/1602/railway-routes) -- Low level library for generating Rails-style routes.
   - [Chungking](https://github.com/olalonde/chungking) -- Low level library for using Rails-style controllers with Express.
-  - [sails](http://sailsjs.com) -- Full stack MVC framework with support for mapping socket.io event handlers to Express routes.
+  - [sails](http://sailsjs.com) -- Full stack MVC framework which automatically socket.io event handlers to Express routes.
 
 ## Boilerplate
 
