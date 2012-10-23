@@ -14,6 +14,7 @@ Misc modules that extend Express or provide useful utilities.
  -  [Express Helpers](https://github.com/masahiroh/express-helpers) -- Misc view helpers for Express (broken link, [try this package](https://github.com/tanema/express-helpers))
  -  [Express JSONP](https://github.com/tehlulz/jsonp) -- JSONP and JSON fallbacks for cross domain AJAX
  -  [Express Load](https://github.com/jarradseers/express-load) -- Autoload scripts (routes, models, controllers...) into application instance for large Express applications
+ - [express-error](https://github.com/barc/express-error) -- Injects source code into Express 3 error stack for JavaScript and CoffeeScript. Very useful for CoffeeSrcipt. From [Barc](http://barc.com)
 
 ## Template Engines
 
@@ -30,7 +31,7 @@ Template engines that are Express compliant out of the box.
  - [Blade](https://github.com/bminer/node-blade) -- HTML Template Compiler, inspired by Jade & Haml
  - [Haml-Coffee](https://github.com/netzpirat/haml-coffee) -- Haml templates where you can write inline CoffeeScript.
  - [Webfiller](https://github.com/haraldrudell/webfiller) -- plain-html5 dual-side rendering, self-configuring routes, organized source tree, 100% js.
- - [express-hbs](https://github.com/barc/express-hbs) -- Handlebars with layouts, partials and blocks.
+ - [express-hbs](https://github.com/barc/express-hbs) -- Handlebars with layouts, partials and blocks for express 3 from [Barc](http://barc.com)
 
  The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
