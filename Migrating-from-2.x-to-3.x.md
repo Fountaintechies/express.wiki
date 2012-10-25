@@ -24,7 +24,6 @@
   - template engine compliance from `engine.compile(str, options) => Function` to `engine.__express(filename, options, callback)`
   - `express.createServer()` is now simply `express()` (but remains for BC). 
     - Keep in mind that the return value of `express()` is __no longer an `http.Server` instance__. (See the **Application function** section below for more details)
-  - Use `express.cookieParser('secret')` instead of passing the secret to the `express.session()` middleware. The 'secret' option in the `express.session()` middleware has been removed.
 
 ## View options
 
