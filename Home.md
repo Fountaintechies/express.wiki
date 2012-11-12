@@ -12,7 +12,6 @@ Misc modules that extend Express or provide useful utilities.
  - [Express Configuration](http://github.com/visionmedia/express-configuration) -- Async configuration
  - [Express Resource](http://github.com/visionmedia/express-resource) -- Resourceful routing
  -  [Express Helpers](https://github.com/masahiroh/express-helpers) -- Misc view helpers for Express (broken link, [try this package](https://github.com/tanema/express-helpers))
- -  [Express JSONP](https://github.com/tehlulz/jsonp) -- JSONP and JSON fallbacks for cross domain AJAX
  -  [Express Load](https://github.com/jarradseers/express-load) -- Autoload scripts (routes, models, controllers...) into application instance for large Express applications
  - [express-error](https://github.com/barc/express-error) -- Injects source code into Express 3 error stack for JavaScript and CoffeeScript. Very useful for CoffeeSrcipt. From [Barc](http://barc.com)
 
