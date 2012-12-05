@@ -60,4 +60,5 @@ Template engines that are Express compliant out of the box.
 ## Middleware
 
   - Visit the [Connect](https://github.com/senchalabs/connect/wiki) wiki for middleware.
-  - [Flashify](https://github.com/tehlulz/flashify) for rails type notifications
+  - [Flashify](https://github.com/tehlulz/flashify) -- for rails type notifications
+  - [express-uncapitalize](https://github.com/jamiesteven/express-uncapitalize) -- redirect HTTP requests containing uppercase to a canonical lowercase form.
