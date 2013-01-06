@@ -2,7 +2,7 @@
 
   - `res.render()` "status" option (use node's `res.statusCode=` or `res.status(code).render(...)`)
   - `res.render()` "charset" option (use `res.charset=`)
-  - `res.local(name, value)` (use `res.locals.name = value` or `res.locals({ name: value })` instead)
+  - `res.local(foo, bar)` (use `res.locals.foo = bar` or `res.locals({ foo: bar })` instead)
   - `app.dynamicHelpers()` (use middleware + `res.locals`)
   - `app.helpers()` (use `app.locals`)
   - the concept of a "layout" (template engine specific now)
@@ -155,4 +155,4 @@ app.use(function(err, req, res, next){
 
 ## App- & Request-level local variables
 
- .. todo
+Do not use `name` as a key in app.locals or res.locals because those objects are Function object instances. Any attempt to set them will be silently ignored. Other unstable or unusable top level keys are listed here: [Function Instance Properties](https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Global_Objects/Function#Function_instance-Properties)
