@@ -32,6 +32,7 @@ Template engines that are Express compliant out of the box.
  - [Haml-Coffee](https://github.com/netzpirat/haml-coffee) -- Haml templates where you can write inline CoffeeScript.
  - [Webfiller](https://github.com/haraldrudell/webfiller) -- plain-html5 dual-side rendering, self-configuring routes, organized source tree, 100% js.
  - [express-hbs](https://github.com/barc/express-hbs) -- Handlebars with layouts, partials and blocks for express 3 from [Barc](http://barc.com)
+ - [express3-handlebars](https://github.com/ericf/express3-handlebars) -- A Handlebars view engine for Express which doesn't suck.
 
  The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
