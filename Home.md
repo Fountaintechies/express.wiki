@@ -40,7 +40,7 @@ Template engines that are Express compliant out of the box.
   - [base12](https://github.com/Skookum/base12) -- a [12factor.net](http://12factor.net) web app platform, built on express 3. Ported from our 2-year evolving boilerplate at Skookum Digital Works.
   - [Monorail.js](https://github.com/runexec/Monorail.js) -- Ultra lightweight MVC framework for Node.js 
   - [Locomotive](http://locomotivejs.org/) -- Powerful MVC framework for Node.js. Inspired by Ruby on Rails.
-  - [RailwayJS](http://railwayjs.com/) -- High-level MVC framework inspired by RoR
+  - [CompoundJS](http://compoundjs.com/) -- High-level MVC framework inspired by RoR
   - [Calipso](https://github.com/cliftonc/calipso) -- A Content Management System based on Express & Mongoose
   - [Derby](http://derbyjs.com/) -- A real-time, collaborative application framework
   - [Bones](https://github.com/developmentseed/bones) -- A client/server application framework built with Express & Backbone
