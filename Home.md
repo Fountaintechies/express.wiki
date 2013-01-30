@@ -63,3 +63,4 @@ Template engines that are Express compliant out of the box.
   - Visit the [Connect](https://github.com/senchalabs/connect/wiki) wiki for middleware.
   - [Flashify](https://github.com/tehlulz/flashify) -- for rails type notifications
   - [express-uncapitalize](https://github.com/jamiesteven/express-uncapitalize) -- redirect HTTP requests containing uppercase to a canonical lowercase form.
+  - [express-simple-cdn](https://github.com/jamiesteven/express-simple-cdn) -- easily use a CDN for your static assets, with multiple host support (ex. cdn1.host.com, cdn2.host.com).
