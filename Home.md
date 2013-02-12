@@ -7,6 +7,7 @@
 
 Misc modules that extend Express or provide useful utilities.
 
+ - [session.socket.io (SessionSockets)](https://github.com/functioncallback/session.socket.io) -- Connect middleware sessions in socket.io
  - [Express Expose](http://github.com/visionmedia/express-expose) -- Expose js objects, functions, and modules to client-side scripts
  - [Express Messages](http://github.com/visionmedia/express-messages) -- Flash message display dynamicHelper
  - [Express Configuration](http://github.com/visionmedia/express-configuration) -- Async configuration
