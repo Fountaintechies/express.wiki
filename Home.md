@@ -68,3 +68,4 @@ Template engines that are Express compliant out of the box.
   - [express-simple-cdn](https://github.com/jamiesteven/express-simple-cdn) -- easily use a CDN for your static assets, with multiple host support (ex. cdn1.host.com, cdn2.host.com).
   - [static-expiry](https://github.com/paulwalker/connect-static-expiry) -- fingerprinted URLs/Caching Headers for static assets including external domain(s) support.
   - [express-slash](https://github.com/ericf/express-slash) -- Express middleware for people who are anal about trailing slashes.
+  - [express-debug](https://github.com/devoidfury/express-debug) -- unobtrusive development tool that adds a tab with information about req, session, locals, and more to your application.
