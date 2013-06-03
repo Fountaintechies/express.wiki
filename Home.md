@@ -16,6 +16,7 @@ Misc modules that extend Express or provide useful utilities.
  -  [Express Load](https://github.com/jarradseers/express-load) -- Autoload scripts (routes, models, controllers...) into application instance for large Express applications
  - [express-error](https://github.com/barc/express-error) -- Injects source code into Express 3 error stack for JavaScript and CoffeeScript. Very useful for CoffeeSrcipt. From [Barc](http://barc.com)
  - [express-group](https://github.com/damienklinnert/express-group) -- Group express routes and middleware
+ - [express-module-server](https://github.com/jaitaiwan/express-module-server) -- Middleware wrapper for google's [module-server](https://github.com/google/module-server)
 
 ## Template Engines
 
