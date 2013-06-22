@@ -60,7 +60,7 @@ Template engines that are Express compliant out of the box.
   - [Boilerplate](http://github.com/robrighter/node-boilerplate) -- boilerplate app supplying Express, Connect, Socket-IO, Jade and more.
   - [express-site-template](https://github.com/langpavel/node-express-site-template) -- jade, stylus, sessions with redis
   - [backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio) -- Boilerplate app supplying backbone, mongoose, and socket.io
-  - [node-express-mongoose](https://github.com/madhums/node-express-mongoose) -- A boilerplate application for building web apps using express, mongoose and passport. (complete application - [demo](http://nodejs-express-demo.herokuapp.com/))
+  - [node-express-mongoose](https://github.com/madhums/node-express-mongoose) -- A boilerplate application for building web apps using express, mongoose and passport. ([demo](http://nodejs-express-demo.herokuapp.com/))
 
 ## Middleware
 
