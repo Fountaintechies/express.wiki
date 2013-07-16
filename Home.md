@@ -17,6 +17,7 @@ Misc modules that extend Express or provide useful utilities.
  - [express-error](https://github.com/barc/express-error) -- Injects source code into Express 3 error stack for JavaScript and CoffeeScript. Very useful for CoffeeSrcipt. From [Barc](http://barc.com)
  - [express-group](https://github.com/damienklinnert/express-group) -- Group express routes and middleware
  - [express-module-server](https://github.com/jaitaiwan/express-module-server) -- Middleware wrapper for google's [module-server](https://github.com/google/module-server)
+ - [Express Path](https://github.com/hyubs/express-path) -- Easy route mapping for Express
 
 ## Template Engines
 
