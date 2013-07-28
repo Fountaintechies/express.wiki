@@ -73,3 +73,4 @@ Template engines that are Express compliant out of the box.
   - [express-slash](https://github.com/ericf/express-slash) -- Express middleware for people who are anal about trailing slashes.
   - [express-debug](https://github.com/devoidfury/express-debug) -- unobtrusive development tool that adds a tab with information about req, session, locals, and more to your application.
   - [view-helpers](https://github.com/madhums/node-view-helpers) -- An express middleware that provides common helper methods to the views.
+  - [express-partial-response](https://github.com/nemtsov/express-partial-response) -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
