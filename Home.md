@@ -19,6 +19,7 @@ Misc modules that extend Express or provide useful utilities.
  - [express-module-server](https://github.com/jaitaiwan/express-module-server) -- Middleware wrapper for google's [module-server](https://github.com/google/module-server)
  - [Express Path](https://github.com/hyubs/express-path) -- Easy route mapping for Express
  - [Express State](https://github.com/yahoo/express-state) -- Share configuration and state data of an Express app with the client-side via JavaScript.
+ - [Express Shared Routes](https://github.com/hrajchert/express-shared-routes) -- Small library that let you name routes and easily create navigation components like menus and breadcrumbs.
 
 ## Template Engines
 
