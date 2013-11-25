@@ -57,6 +57,8 @@ Template engines that are Express compliant out of the box.
   - [Railway-routes](https://github.com/1602/railway-routes) -- Low level library for generating Rails-style routes.
   - [Chungking](https://github.com/olalonde/chungking) -- Low level library for using Rails-style controllers with Express.
   - [sails.js](http://sailsjs.com) -- Realtime MVC framework which normalizes socket.io to Express routes and connect middleware.
+  - [Ghost](https://ghost.org/) -- Blogging platform.
+  - [Krakenjs](http://krakenjs.com/) -- A Node.js web application framework by PayPal.
 
 ## Boilerplate
 
