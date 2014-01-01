@@ -15,6 +15,7 @@ Misc modules that extend Express or provide useful utilities.
  -  [Express Helpers](https://github.com/masahiroh/express-helpers) -- Misc view helpers for Express (broken link, [try this package](https://github.com/tanema/express-helpers))
  -  [Express Load](https://github.com/jarradseers/express-load) -- Autoload scripts (routes, models, controllers...) into application instance for large Express applications
  - [express-error](https://github.com/barc/express-error) -- Injects source code into Express 3 error stack for JavaScript and CoffeeScript. Very useful for CoffeeSrcipt. From [Barc](http://barc.com)
+ - [express-error-with-sources](https://github.com/floatdrop/express-error-with-sources) -- Plain javascript port of [express-error](https://github.com/barc/express-error) that injects sources into err.stack
  - [express-group](https://github.com/damienklinnert/express-group) -- Group express routes and middleware
  - [express-module-server](https://github.com/jaitaiwan/express-module-server) -- Middleware wrapper for google's [module-server](https://github.com/google/module-server)
  - [Express Path](https://github.com/hyubs/express-path) -- Easy route mapping for Express
