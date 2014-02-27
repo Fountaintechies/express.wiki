@@ -22,7 +22,7 @@ app.configure('development', function() {
    // configure stuff here
 });
 // becomes
-if (...) {
+if ('development' == app.get('env')) {
    // configure stuff here
 }
 ```
