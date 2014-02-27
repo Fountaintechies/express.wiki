@@ -4,14 +4,12 @@ Express 3.x to 4.0 migration guide.
 
 Express 4 no longer has connect as a dependency. This means that ALL of the bundled middleware (except `static`) is no longer available on the `express` module. Each of these middlewares is available as modules referenced below. This change was made to allow for these middleware to receive fixes, updates, and releases without impacting express release cycles and vice versa.
 
-* logger [morgan](https://github.com/expressjs/morgan)
 * bodyParser [body-parser](https://github.com/expressjs/body-parser)
 * cookieParser [cookie-parser](https://github.com/expressjs/cookie-parser)
-* cookieSession [cookie-session](https://github.com/expressjs/cookie-session)
 * favicon [static-favicon](https://github.com/expressjs/favicon)
 * session [express-session](https://github.com/expressjs/session)
-* basicAuth [basic-auth-connect](https://github.com/expressjs/basic-auth-connect)
-* csrf
+
+others documented here [https://github.com/senchalabs/connect#middleware](https://github.com/senchalabs/connect#middleware)
 
 # Removed
 
