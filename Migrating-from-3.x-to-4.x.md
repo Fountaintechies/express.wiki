@@ -22,7 +22,8 @@ app.configure('development', function() {
    // configure stuff here
 });
 // becomes
-if ('development' == app.get('env')) {
+var env = process.env.NODE_ENV || 'development';
+if ('development' == env) {
    // configure stuff here
 }
 ```
