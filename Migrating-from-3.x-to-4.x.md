@@ -45,8 +45,12 @@ All connect middleware lives in separate modules with the exception of `express.
 ## req.accepted()
 Use `req.accepts()` instead.
 
-`req.accepts*` -> `req.accepts*s` - i.e. `req.acceptsEncoding` -> `req.acceptsEncodings`
-`req.accepts*` with [accepts](https://github.com/expressjs/accepts)
+* `req.accepts()`
+* `req.acceptsEncodings()`
+* `req.acceptsCharsets()`
+* `req.acceptsLanguages()`
+
+All use [accepts](https://github.com/expressjs/accepts) internally.
 
 ## res.location()
 No longer does relative URL resolution. Browsers will handle relative urls themselves.
@@ -61,18 +65,19 @@ When mounting an express app in another express app
 
 ## req.params
 
-is now an object instead of an array
+Is now an object instead of an array. This will not break your app if you used the `req.params[##]` style for regexp routes where parameter names are not known.
 
 ## res.locals
 
-is no longer a function. It is a plain js object. Treat it as such.
+Is no longer a function. It is a plain js object. Treat it as such.
    
 ## res.headerSent
 
-changed to `headersSent` to match the node.js ServerResponse object
+Changed to `headersSent` to match the node.js ServerResponse object. Your app likely didn't use this and thus it won't be an issue.
 
 ## req.is
-- `req.is` with [type-is](https://github.com/expressjs/type-is)
+
+Uses [type-is](https://github.com/expressjs/type-is) internally now.
 
 # added
 
