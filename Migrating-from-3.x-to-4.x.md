@@ -1,5 +1,7 @@
 Express 3.x to 4.0 migration guide.
 
+See [Express 4.x docs](http://expressjs.com/4x/api.html) for more examples and complete API documentation.
+
 # Overview
 
 Express 4 no longer has connect as a dependency. This means that ALL of the bundled middleware (except `static`) is no longer available on the `express` module. Each of these middlewares is available as modules referenced below. This change was made to allow for these middleware to receive fixes, updates, and releases without impacting express release cycles and vice versa.
