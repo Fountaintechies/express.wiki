@@ -1,3 +1,5 @@
+ - [[Migrating from 3.x to 4.x]]
+ - [[New features in 4.x]]
  - [[Migrating from 2.x to 3.x]]
  - [[New features in 3.x]]
  - [[Application Patterns]]
