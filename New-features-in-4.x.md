@@ -4,11 +4,11 @@ None of the middleware from connect is bundled with express (or exposed on the `
 
 See [middleware modules](https://github.com/senchalabs/connect?source=c#middleware) for a list of modules for old connect middleware.
 
-### Router improvements
+## Router improvements
 
 express now exposes a better `Router` and route api to curb many instanced of duplicating route naming and make it easier to split Routers into files for project organization. 
 
-#### app.route(path)
+### app.route(path)
 
 Instead of using `app.get()`, `app.post()`, etc... verb directly (still supported). There is a new `route()` method which returns an instance of a `Route`. You can then call all of the HTTP verbs on this instance and even add middleware specific to this route.
 
@@ -22,7 +22,7 @@ app.route('/users')
 
 Additionally, the returned route has an `.all()` method which is helpful if you want to add "middleware" to the route or handle all VERBS.
 
-#### Router
+### Router
 
 Another addition is the public API for express `Router`s. A Router is like a mini express app. It contains no views or settings but does provide the typical routing APIs (`.use`, `.get`, `.param`, `.route`).
 
