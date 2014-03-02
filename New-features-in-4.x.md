@@ -1,3 +1,5 @@
+See [Express 4.x docs](http://expressjs.com/4x/api.html) for more examples and complete API documentation.
+
 ## removed bundled middleware
 
 None of the middleware from connect is bundled with express (or exposed on the `express` module). Any middleware you want to use should be installed and listed in your apps package.json. This allows for feature fixes and faster updates to middleware without affecting express core.
