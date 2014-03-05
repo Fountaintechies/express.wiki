@@ -52,7 +52,8 @@ Use `req.accepts()` instead.
 * `req.acceptsCharsets()`
 * `req.acceptsLanguages()`
 
-All use [accepts](https://github.com/expressjs/accepts) internally.
+All use [accepts](https://github.com/expressjs/accepts) internally. 
+Please refer to `accepts` for any issues or documentation requests.
 
 ## res.location()
 No longer does relative URL resolution. Browsers will handle relative urls themselves.
@@ -80,6 +81,7 @@ Changed to `headersSent` to match the node.js ServerResponse object. Your app li
 ## req.is
 
 Uses [type-is](https://github.com/expressjs/type-is) internally now.
+Please refer to `type-is` for any issues or documentation requests.
 
 # added
 
