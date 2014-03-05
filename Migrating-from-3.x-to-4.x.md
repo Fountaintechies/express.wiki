@@ -1,4 +1,4 @@
-Express 3.x to 4.0 migration guide.
+Express 3.x to 4.0 migration guide. You may also be interested in [New features in 4.x](https://github.com/visionmedia/express/wiki/New-features-in-4.x).
 
 See [Express 4.x docs](http://expressjs.com/4x/api.html) for more examples and complete API documentation.
 
