@@ -10,6 +10,19 @@ See [middleware modules](https://github.com/senchalabs/connect?source=c#middlewa
 
 express now exposes a better `Router` and route api to curb many instanced of duplicating route naming and make it easier to split Routers into files for project organization. 
 
+### no more app.use(app.router)
+
+All routing methods will be added in the order in which they appear. You should __not__ do `app.use(app.router)`. This eliminates the most common issue with Express.
+
+In other words, mixing `app.use()` and `app[VERB]()` will work __exactly__ in the order in which they are called.
+
+```js
+app.get('/', home);
+app.use('/public', require('st')(process.cwd());
+app.get('/users', users.list);
+app.post('/users', users.create);
+```
+
 ### app.route(path)
 
 Instead of using `app.get()`, `app.post()`, etc... verb directly (still supported). There is a new `route()` method which returns an instance of a `Route`. You can then call all of the HTTP verbs on this instance and even add middleware specific to this route.
