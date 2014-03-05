@@ -34,6 +34,39 @@ if ('development' == env) {
 
 The middleware stack has been overhauled to avoid confusion with `.use` vs `.get` (or other HTTP verbs) and as a result, the need to every manually do `app.use(app.router)` has been removed. See the Routers section below on the new middleware and routing apis.
 
+If you had code that looked like this:
+
+```js
+app.use(cookieParser());
+app.use(bodyParser());
+/// .. other middleware .. doesn't matter what
+app.use(app.router); // <--- this line will be removed
+
+// more middleware (executes after routes)
+app.use(function(req, res, next);
+// error handling middleware
+app.use(function(err, req, res, next) {});
+
+app.get('/' ...);
+app.post(...);
+```
+
+`app.router` has been removed and middleware and routes are executed in the order they are added. Your code should move any calls to `app.use` that came after `app.use(app.router)` after any routes (HTTP verbs).
+
+```js
+app.use(cookieParser());
+app.use(bodyParser());
+/// .. other middleware .. doesn't matter what
+
+app.get('/' ...);
+app.post(...);
+
+// more middleware (executes after routes)
+app.use(function(req, res, next);
+// error handling middleware
+app.use(function(err, req, res, next) {});
+```
+
 ## express.createServer()
 
 Long deprecated. Just use `express()` to create a new app.
