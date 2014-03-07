@@ -18,7 +18,7 @@ In other words, mixing `app.use()` and `app[VERB]()` will work __exactly__ in th
 
 ```js
 app.get('/', home);
-app.use('/public', require('st')(process.cwd());
+app.use('/public', require('st')(process.cwd()));
 app.get('/users', users.list);
 app.post('/users', users.create);
 ```
