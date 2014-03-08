@@ -71,7 +71,7 @@ app.use(function(err, req, res, next) {});
 
 Long deprecated. Just use `express()` to create a new app.
 
-## connect and connect middleware
+## connect middleware
 
 All connect middleware lives in separate modules with the exception of `express.static` which is provided for convenience. Everything else benefits from being a separate module with its own versioning.
 
