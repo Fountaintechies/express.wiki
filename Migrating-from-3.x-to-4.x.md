@@ -88,6 +88,10 @@ Use `req.accepts()` instead.
 All use [accepts](https://github.com/expressjs/accepts) internally. 
 Please refer to `accepts` for any issues or documentation requests.
 
+Note that these properties may have changed from arrays to functions. 
+To use them as "arrays", simply don't pass any arguments.
+For example, `req.acceptsLanguages() // => ['en', 'es', 'fr']`.
+
 ## res.location()
 No longer does relative URL resolution. Browsers will handle relative urls themselves.
 
