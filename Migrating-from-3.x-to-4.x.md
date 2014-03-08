@@ -75,6 +75,24 @@ Long deprecated. Just use `express()` to create a new app.
 
 All connect middleware lives in separate modules with the exception of `express.static` which is provided for convenience. Everything else benefits from being a separate module with its own versioning.
 
+## connect patches
+
+Connected patched node's prototypes globally.
+This is considered bad behavior and has been removed in Connect 3.
+Some of these patches are:
+
+- `res.on('header')`
+- `res.charset` 
+- `res.headerSent` - use node's `res.headersSent` instead
+
+You should not use these in any Connect or Express libraries anymore.
+
+## res.charset
+
+If you want Express to set a default charset (which you should), 
+use `res.set('content-type')` or `res.type()` to set the header.
+A default charset will NOT be added when using `res.setHeader()`.
+
 # changed
 
 ## req.accepted()
