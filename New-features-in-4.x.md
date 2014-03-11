@@ -8,7 +8,7 @@ See [middleware modules](https://github.com/senchalabs/connect?source=c#middlewa
 
 ## Router improvements
 
-express now exposes a better `Router` and route api to curb many instanced of duplicating route naming and make it easier to split Routers into files for project organization. 
+express now exposes a better `Router` and route api to curb many instances of duplicating route naming and make it easier to split Routers into files for project organization. 
 
 ### no more app.use(app.router)
 
