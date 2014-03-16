@@ -32,7 +32,7 @@ if ('development' == env) {
 
 ## app.router
 
-The middleware stack has been overhauled to avoid confusion with `.use` vs `.get` (or other HTTP verbs) and as a result, the need to every manually do `app.use(app.router)` has been removed. See the Routers section below on the new middleware and routing apis.
+The middleware stack has been overhauled to avoid confusion with `.use` vs `.get` (or other HTTP verbs) and as a result, the need to ever manually do `app.use(app.router)` has been removed. See the Routers section below on the new middleware and routing apis.
 
 If you had code that looked like this:
 
