@@ -52,11 +52,13 @@ people.use(function(req, res, next) {
 
 people.get('/', function(req, res, next) {
 });
+
+module.exports.people = people;
 ```
 
 You can mount it under the '/people' path so that any request to `/people/*` will route to the people router.
 ```js
-app.use('/people', require('./routes/people'));
+app.use('/people', require('./routes/people').people);
 ```
 
 See the [Router docs](http://expressjs.com/4x/api.html#router) for more examples.
