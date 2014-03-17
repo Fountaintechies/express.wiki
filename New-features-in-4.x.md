@@ -43,7 +43,7 @@ Another addition is the public API for express `Router`s. A Router is like a min
 
 Apps and Routers can also `.use()` other routers allowing you to create files that export a router to organize your apps better.
 
-Image an example `routes/people.js' in your project.
+Imagine an example `routes/people.js' in your project.
 ```js
 var people = express.Router();
 
