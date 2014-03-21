@@ -36,7 +36,7 @@ if ('development' == env) {
 app.use('/users/:user_id', function(req, res, next) {
   // req.params.user_id exists here
 });
-
+```
 ## app.router
 
 The middleware stack has been overhauled to avoid confusion with `.use` vs `.get` (or other HTTP verbs) and as a result, the need to ever manually do `app.use(app.router)` has been removed. See the Routers section below on the new middleware and routing apis.
