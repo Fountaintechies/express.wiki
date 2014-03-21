@@ -8,7 +8,7 @@ See [middleware modules](https://github.com/senchalabs/connect?source=c#middlewa
 
 ## Router improvements
 
-express now exposes a better `Router` and route api to curb many instances of duplicating route naming and make it easier to split Routers into files for project organization. 
+express now exposes a better `Router` and route API to curb many instances of duplicating route naming and make it easier to split Routers into files for project organization. 
 
 ### no more app.use(app.router)
 
@@ -25,7 +25,7 @@ app.post('/users', users.create);
 
 ### app.route(path)
 
-Instead of using `app.get()`, `app.post()`, etc... verb directly (still supported). There is a new `route()` method which returns an instance of a `Route`. You can then call all of the HTTP verbs on this instance and even add middleware specific to this route.
+Instead of using the `app.get()`, `app.post()`, etc... verbs directly (which are still supported), a new `route()` method, which returns an instance of a `Route`, can be used. You can then call all of the HTTP verbs on this instance and even add middleware specific to this route.
 
 ```js
 app.route('/users')
@@ -35,7 +35,7 @@ app.route('/users')
 
 `route()` takes a `path` argument which is the same argument you pass to `.get()` or `.post()` when creating a  route.
 
-Additionally, the returned route has an `.all()` method which is helpful if you want to add "middleware" to the route or handle all VERBS.
+Additionally, the returned route has an `.all()` method which is helpful if you want to add middleware to the route or handle all VERBS.
 
 ### Router
 
@@ -43,7 +43,7 @@ Another addition is the public API for express `Router`s. A Router is like a min
 
 Apps and Routers can also `.use()` other routers allowing you to create files that export a router to organize your apps better.
 
-Imagine an example `routes/people.js' in your project.
+Imagine an example `routes/people.js` in your project.
 ```js
 var people = express.Router();
 
@@ -56,7 +56,7 @@ people.get('/', function(req, res, next) {
 module.exports.people = people;
 ```
 
-You can mount it under the '/people' path so that any request to `/people/*` will route to the people router.
+You can mount it under the `/people` path so that any request to `/people/*` will route to the people router.
 ```js
 app.use('/people', require('./routes/people').people);
 ```
