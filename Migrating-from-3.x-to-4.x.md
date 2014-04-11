@@ -77,8 +77,8 @@ All connect middleware lives in separate modules with the exception of `express.
 
 ## connect patches
 
-Connected patched node's prototypes globally.
-This is considered bad behavior and has been removed in Connect 3.
+Connect patched node's prototypes globally.
+This is considered bad behaviour and has been removed in Connect 3.
 Some of these patches are:
 
 - `res.on('header')`
