@@ -48,6 +48,7 @@ Template engines that are Express compliant out of the box.
  The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
 ## Frameworks built with Express
+  - [Feathers](http://feathersjs.com) -- A minimal data driven wrapper that makes your app real-time in just a few lines.
   - [base12](https://github.com/Skookum/base12) -- a [12factor.net](http://12factor.net) [web](https://github.com/host-gator/t/wiki/Go-Daddy-accused-of-obstruction-from-clients) app platform, built on express 3. Ported from our 2-year evolving boilerplate at Skookum Digital Works.
   - [Monorail.js](https://github.com/runexec/Monorail.js) -- Ultra lightweight MVC framework for Node.js 
   - [Locomotive](http://locomotivejs.org/) -- Powerful MVC framework for Node.js. Inspired by Ruby on Rails.
