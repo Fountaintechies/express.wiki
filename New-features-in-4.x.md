@@ -4,7 +4,7 @@ See [Express 4.x docs](http://expressjs.com/4x/api.html) for more examples and c
 
 None of the middleware from connect is bundled with express (or exposed on the `express` module). Any middleware you want to use should be installed and listed in your apps package.json. This allows for feature fixes and faster updates to middleware without affecting express core.
 
-See [middleware modules](https://github.com/senchalabs/connect?source=c#middleware) for a list of modules for old connect middleware.
+See [middleware modules](https://github.com/senchalabs/connect#middleware) for a list of modules for old connect middleware.
 
 ## Router improvements
 
