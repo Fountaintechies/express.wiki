@@ -66,6 +66,7 @@ Template engines that are Express compliant out of the box.
   - [Ghost](https://ghost.org/) -- Blogging platform.
   - [Krakenjs](http://krakenjs.com/) -- A Node.js web application framework by PayPal.
   - [Keystonejs](http://keystonejs.com/) -- A Node.js CMS and web application platform built on express and mongo.
+  - [Maglev](https://github.com/seeden/maglev) -- Preconfigured simple NodeJS framework built on express 4.1 and mongoose with support of hierarchical role based access control.
 
 ## Boilerplate
 
