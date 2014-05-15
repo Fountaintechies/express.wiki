@@ -8,7 +8,7 @@ Express 4 no longer has connect as a dependency. This means that ALL of the bund
 
 * bodyParser [body-parser](https://github.com/expressjs/body-parser)
 * cookieParser [cookie-parser](https://github.com/expressjs/cookie-parser)
-* favicon [static-favicon](https://github.com/expressjs/favicon)
+* favicon [serve-favicon](https://github.com/expressjs/serve-favicon)
 * session [express-session](https://github.com/expressjs/session)
 
 others documented here [https://github.com/senchalabs/connect#middleware](https://github.com/senchalabs/connect#middleware)
