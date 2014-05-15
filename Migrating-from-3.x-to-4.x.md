@@ -6,6 +6,8 @@ See [Express 4.x docs](http://expressjs.com/4x/api.html) for more examples and c
 
 Express 4 no longer has connect as a dependency. This means that ALL of the bundled middleware (except `static`) is no longer available on the `express` module. Each of these middlewares is available as modules referenced below. This change was made to allow for these middleware to receive fixes, updates, and releases without impacting express release cycles and vice versa.
 
+**These are not direct replacements; please read their documentation before blindly using them with old arguments**
+
 * bodyParser [body-parser](https://github.com/expressjs/body-parser)
 * cookieParser [cookie-parser](https://github.com/expressjs/cookie-parser)
 * favicon [serve-favicon](https://github.com/expressjs/serve-favicon)
