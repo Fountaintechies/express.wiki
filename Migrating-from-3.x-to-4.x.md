@@ -158,4 +158,4 @@ See the Routes and Routing docs to better understand how to create routes in exp
 
 ## Router and Route middleware
 
-The Router has been overhauled to be a full fledge middleware router. The Router is a good way to separate your routes into files/modules without sacrificing features like parameter matching and middleware. See the Routes and [Routing docs](http://expressjs.com/4x/api.html#router).
+The Router has been overhauled to be a full fledged middleware router. The Router is a good way to separate your routes into files/modules without sacrificing features like parameter matching and middleware. See the Routes and [Routing docs](http://expressjs.com/4x/api.html#router).
