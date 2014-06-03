@@ -35,7 +35,7 @@ Template engines that are Express compliant out of the box.
  - [hulk-hogan](https://github.com/quangv/hulk-hogan) -- adapter for Twitter's [Hogan.js](http://twitter.github.com/hogan.js/) (Mustache syntax), with support for Partials
  - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
  - [swig](https://github.com/paularmstrong/swig) -- fast, Django-like template engine
- - [Nunjucks](https://github.com/jlongster/nunjucks) -- inspired by jinja/twig
+ - [Nunjucks](https://github.com/mozilla/nunjucks) -- inspired by jinja/twig
  - [whiskers](https://github.com/gsf/whiskers.js) -- small, fast, mustachioed
  - [Blade](https://github.com/bminer/node-blade) -- HTML Template Compiler, inspired by Jade & Haml
  - [Haml-Coffee](https://github.com/netzpirat/haml-coffee) -- Haml templates where you can write inline CoffeeScript.
