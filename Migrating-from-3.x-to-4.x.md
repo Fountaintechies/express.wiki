@@ -143,27 +143,29 @@ No longer resolves relative URLs. Browsers will handle relative URLs themselves.
 
 When mounting an Express app in another Express app.
 
-## Changes to Configuration
+## Changes to Configuration in Express 4
 
-* `json spaces` In development, this is no longer enabled by default.
+### `json spaces`
 
-## `req.params`
+In development, this is no longer enabled by default.
+
+### `req.params`
 
 Is now an object instead of an array. 
 
 This won't break your app if you used the `req.params[##]` style for regexp routes where parameter names are unknown.
 
-## `res.locals`
+### `res.locals`
 
 Is now an object instead of a function.
    
-## `res.headerSent`
+### `res.headerSent`
 
 Changed to `headersSent` to match the Node.js `ServerResponse` object. 
 
 You probably never used this, so it probably won't be an issue.
 
-## `req.is`
+### `req.is`
 
 Now uses [type-is](https://github.com/expressjs/type-is) internally.
 Please refer to `type-is` for any issues or documentation requests.
