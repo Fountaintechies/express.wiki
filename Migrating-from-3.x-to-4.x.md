@@ -4,22 +4,27 @@ See [Express 4.x docs](http://expressjs.com/4x/api.html) for more examples and c
 
 # Overview
 
-Express 4 no longer has connect as a dependency. This means that ALL of the bundled middleware (except `static`) is no longer available on the `express` module. Each of these middlewares is available as modules referenced below. This change was made to allow for these middleware to receive fixes, updates, and releases without impacting express release cycles and vice versa.
+**Express 4 no longer has Connect as a dependency.** This means that ALL bundled middleware (except `static`) is no longer available on the `express` module. Each middleware is available as a module. (More on this below.)
 
-**These are not direct replacements; please read their documentation before blindly using them with old arguments**
+This change allows middleware to receive fixes, updates, and releases, without impacting Express release cycles (and vice-versa).
+
+**These are not direct replacements. Please read their documentation _before_ blindly using them with old arguments.**
 
 * bodyParser [body-parser](https://github.com/expressjs/body-parser)
 * cookieParser [cookie-parser](https://github.com/expressjs/cookie-parser)
 * favicon [serve-favicon](https://github.com/expressjs/serve-favicon)
 * session [express-session](https://github.com/expressjs/session)
 
-others documented here [https://github.com/senchalabs/connect#middleware](https://github.com/senchalabs/connect#middleware)
+Others documented here:
+<https://github.com/senchalabs/connect#middleware>
 
-# Removed
+# Removals
 
-## app.configure()
+## `app.configure()`
 
-This method is no longer available. If you wish to configure different routes based on environment, use an if statement or alternative module.
+This method is no longer available. 
+
+If you wish to configure different routes based on environment, use an `if` statement, or another module.
 
 ```js
 app.configure('development', function() {
@@ -32,9 +37,11 @@ if ('development' == env) {
 }
 ```
 
-## app.router
+## `app.router`
 
-The middleware stack has been overhauled to avoid confusion with `.use` vs `.get` (or other HTTP verbs) and as a result, the need to ever manually do `app.use(app.router)` has been removed. See the Routers section below on the new middleware and routing apis.
+The middleware stack has been overhauled! This reduces confusion with `.use` vs `.get` (or other HTTP verbs). 
+
+As a result, the need to manually do `app.use(app.router)` has been removed. See the Routers section (below) on the new middleware and routing API.
 
 If you had code that looked like this:
 
@@ -42,7 +49,7 @@ If you had code that looked like this:
 app.use(cookieParser());
 app.use(bodyParser());
 /// .. other middleware .. doesn't matter what
-app.use(app.router); // <--- this line will be removed
+app.use(app.router); // **this line will be removed**
 
 // more middleware (executes after routes)
 app.use(function(req, res, next);
@@ -53,7 +60,9 @@ app.get('/' ...);
 app.post(...);
 ```
 
-`app.router` has been removed and middleware and routes are executed in the order they are added. Your code should move any calls to `app.use` that came after `app.use(app.router)` after any routes (HTTP verbs).
+`app.router` has been removed. Middleware and routes are now executed in the order they're added. 
+
+Your code should move any calls to `app.use` that came after `app.use(app.router)` after any routes (HTTP verbs).
 
 ```js
 app.use(cookieParser());
@@ -69,35 +78,37 @@ app.use(function(req, res, next);
 app.use(function(err, req, res, next) {});
 ```
 
-## express.createServer()
+## `express.createServer()`
 
-Long deprecated. Just use `express()` to create a new app.
+*Long* deprecated. Just create new apps with `express()`.
 
-## connect middleware
+## Connect middleware
 
-All connect middleware lives in separate modules with the exception of `express.static` which is provided for convenience. Everything else benefits from being a separate module with its own versioning.
+All Connect middleware lives in separate modules (with the exception of `express.static` which is provided for convenience). Everything else benefits from being a separate module, with its own versioning.
 
 ## connect patches
 
-Connect patched node's prototypes globally.
-This is considered bad behaviour and has been removed in Connect 3.
+Connect patched Node's prototypes globally.
+This is considered bad behaviour, and was removed in Connect 3.
+
 Some of these patches are:
 
 - `res.on('header')`
 - `res.charset` 
-- `res.headerSent` - use node's `res.headersSent` instead
+- `res.headerSent` Uses Node's `res.headersSent` instead
 
-You should not use these in any Connect or Express libraries anymore.
+You should no longer use these in any Connect or Express libraries.
 
-## res.charset
+## `res.charset`
 
-If you want Express to set a default charset (which you should), 
+If you want Express to set a default charset (and you should!), 
 use `res.set('content-type')` or `res.type()` to set the header.
+
 A default charset will NOT be added when using `res.setHeader()`.
 
-# changed
+# Changed
 
-## app.use
+## `app.use`
 `app.use` now accepts `:params`.
 ```
 app.use('/users/:user_id', function(req, res, next) {
@@ -105,7 +116,7 @@ app.use('/users/:user_id', function(req, res, next) {
 });
 ```
 
-## req.accepted()
+## `req.accepted()`
 Use `req.accepts()` instead.
 
 * `req.accepts()`
@@ -113,49 +124,55 @@ Use `req.accepts()` instead.
 * `req.acceptsCharsets()`
 * `req.acceptsLanguages()`
 
-All use [accepts](https://github.com/expressjs/accepts) internally. 
+All use [`accepts`](https://github.com/expressjs/accepts) internally. 
 Please refer to `accepts` for any issues or documentation requests.
 
 Note that these properties may have changed from arrays to functions. 
-To use them as "arrays", simply don't pass any arguments.
+To continue using them as "arrays", call them without arguments.
 For example, `req.acceptsLanguages() // => ['en', 'es', 'fr']`.
 
-## res.location()
-No longer does relative URL resolution. Browsers will handle relative urls themselves.
+## `res.location()`
+No longer does relative URL resolution. Browsers will handle relative URLs themselves.
 
-## app.route -> app.mountpath
+## `app.route` -> `app.mountpath`
 
-When mounting an express app in another express app
+When mounting an Express app in another Express app.
 
-## config changes
+## Configuration Changes
 
-* `json spaces` no longer enabled by default in development
+* `json spaces` In development, this is no longer enabled by default.
 
-## req.params
+## `req.params`
 
-Is now an object instead of an array. This will not break your app if you used the `req.params[##]` style for regexp routes where parameter names are not known.
+Is now an object instead of an array. This won't break your app if you used the `req.params[##]` style for regexp routes where parameter names are unknown.
 
-## res.locals
+## `res.locals`
 
-Is no longer a function. It is a plain js object. Treat it as such.
+It is no longer a function, but a plain object. Treat it as such.
    
-## res.headerSent
+## `res.headerSent`
 
-Changed to `headersSent` to match the node.js ServerResponse object. Your app likely didn't use this and thus it won't be an issue.
+Changed to `headersSent` to match the Node.js `ServerResponse` object. 
 
-## req.is
+You probably never used this, so it probably won't be an issue.
+
+## `req.is`
 
 Uses [type-is](https://github.com/expressjs/type-is) internally now.
 Please refer to `type-is` for any issues or documentation requests.
 
-# added
+# Added
 
-## app.route(path)
+## `app.route(path)`
 
-Returns a new `Route` instance. A Route is invoked when a request matching the route `path` is received. Routes can have their own middleware stacks and have methods for the http VERBS to process requests.
+Returns a new `Route` instance. A `Route` is invoked when a request matching the route `path` is received. Routes can have their own middleware stacks. They also have methods for the HTTP VERBS to process requests.
 
-See the Routes and Routing docs to better understand how to create routes in express. 
+See the Routes and [Routing docs](http://expressjs.com/4x/api.html#router) for more details on creating routes in Express. 
 
 ## Router and Route middleware
 
-The Router has been overhauled to be a full fledged middleware router. The Router is a good way to separate your routes into files/modules without sacrificing features like parameter matching and middleware. See the Routes and [Routing docs](http://expressjs.com/4x/api.html#router).
+The Router has been overhauled to be a full-fledged middleware router. 
+
+The Router is a good way to separate your routes into files/modules—without sacrificing features like parameter matching and middleware. 
+
+See the Routes and [Routing docs](http://expressjs.com/4x/api.html#router).
