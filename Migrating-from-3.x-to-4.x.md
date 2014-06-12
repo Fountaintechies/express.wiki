@@ -10,17 +10,18 @@ This change allows middleware to receive fixes, updates, and releases, without i
 
 **These are not direct replacements. Please read their documentation _before_ blindly using them with old arguments.**
 
-* bodyParser [body-parser](https://github.com/expressjs/body-parser)
-* cookieParser [cookie-parser](https://github.com/expressjs/cookie-parser)
-* favicon [serve-favicon](https://github.com/expressjs/serve-favicon)
-* session [express-session](https://github.com/expressjs/session)
+* `bodyParser` [body-parser](https://github.com/expressjs/body-parser)
+* `cookieParser` [cookie-parser](https://github.com/expressjs/cookie-parser)
+* `favicon` [serve-favicon](https://github.com/expressjs/serve-favicon)
+* `session` [express-session](https://github.com/expressjs/session)
 
 Others documented here:
 <https://github.com/senchalabs/connect#middleware>
 
-# Removals
 
-## `app.configure()`
+# Removed in Express 4
+
+## ~~`app.configure()`~~
 
 This method is no longer available. 
 
@@ -37,7 +38,7 @@ if ('development' == env) {
 }
 ```
 
-## `app.router`
+## ~~`app.router`~~
 
 The middleware stack has been overhauled! This reduces confusion with `.use` vs `.get` (or other HTTP verbs). 
 
@@ -78,20 +79,19 @@ app.use(function(req, res, next);
 app.use(function(err, req, res, next) {});
 ```
 
-## `express.createServer()`
+## ~~`express.createServer()`~~
 
 *Long* deprecated. Just create new apps with `express()`.
 
 ## Connect middleware
 
-All Connect middleware lives in separate modules (with the exception of `express.static` which is provided for convenience). Everything else benefits from being a separate module, with its own versioning.
+All Connect middleware lives in separate modules (with the exception of `express.static`, which is provided for convenience). Everything else benefits from being a separate module, with its own versioning.
 
-## connect patches
+## Connect's patches
 
-Connect patched Node's prototypes globally.
-This is considered bad behaviour, and was removed in Connect 3.
+Connect patched Node's prototypes globally. This is considered bad behaviour, and was removed in Connect 3.
 
-Some of these patches are:
+Some of these patches were:
 
 - `res.on('header')`
 - `res.charset` 
@@ -99,24 +99,28 @@ Some of these patches are:
 
 You should no longer use these in any Connect or Express libraries.
 
-## `res.charset`
+## ~~`res.charset`~~
 
 If you want Express to set a default charset (and you should!), 
 use `res.set('content-type')` or `res.type()` to set the header.
 
 A default charset will NOT be added when using `res.setHeader()`.
 
-# Changed
+
+# Changed in Express 4
 
 ## `app.use`
+
 `app.use` now accepts `:params`.
-```
+
+```js
 app.use('/users/:user_id', function(req, res, next) {
   // req.params.user_id exists here
 });
 ```
 
 ## `req.accepted()`
+
 Use `req.accepts()` instead.
 
 * `req.accepts()`
@@ -127,28 +131,31 @@ Use `req.accepts()` instead.
 All use [`accepts`](https://github.com/expressjs/accepts) internally. 
 Please refer to `accepts` for any issues or documentation requests.
 
-Note that these properties may have changed from arrays to functions. 
+**Note:** these properties may have changed from arrays to functions. 
 To continue using them as "arrays", call them without arguments.
 For example, `req.acceptsLanguages() // => ['en', 'es', 'fr']`.
 
 ## `res.location()`
-No longer does relative URL resolution. Browsers will handle relative URLs themselves.
 
-## `app.route` -> `app.mountpath`
+No longer resolves relative URLs. Browsers will handle relative URLs themselves.
+
+## `app.route` → `app.mountpath`
 
 When mounting an Express app in another Express app.
 
-## Configuration Changes
+## Changes to Configuration
 
 * `json spaces` In development, this is no longer enabled by default.
 
 ## `req.params`
 
-Is now an object instead of an array. This won't break your app if you used the `req.params[##]` style for regexp routes where parameter names are unknown.
+Is now an object instead of an array. 
+
+This won't break your app if you used the `req.params[##]` style for regexp routes where parameter names are unknown.
 
 ## `res.locals`
 
-It is no longer a function, but a plain object. Treat it as such.
+Is now an object instead of a function.
    
 ## `res.headerSent`
 
@@ -158,10 +165,10 @@ You probably never used this, so it probably won't be an issue.
 
 ## `req.is`
 
-Uses [type-is](https://github.com/expressjs/type-is) internally now.
+Now uses [type-is](https://github.com/expressjs/type-is) internally.
 Please refer to `type-is` for any issues or documentation requests.
 
-# Added
+# Added in Express 4
 
 ## `app.route(path)`
 
@@ -171,7 +178,7 @@ See the Routes and [Routing docs](http://expressjs.com/4x/api.html#router) for m
 
 ## Router and Route middleware
 
-The Router has been overhauled to be a full-fledged middleware router. 
+The Router has been overhauled. It is now a full-fledged middleware router. 
 
 The Router is a good way to separate your routes into files/modules—without sacrificing features like parameter matching and middleware. 
 
