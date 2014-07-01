@@ -95,6 +95,7 @@ Some of these patches were:
 - `res.on('header')`
 - `res.charset` 
 - `res.headerSent` Uses Node's `res.headersSent` instead
+- special handling of `res.setHeader` for `Set-Cookie` header
 
 You should no longer use these in any Connect or Express libraries.
 
@@ -104,6 +105,12 @@ If you want Express to set a default charset (and you should!),
 use `res.set('content-type')` or `res.type()` to set the header.
 
 A default charset will NOT be added when using `res.setHeader()`.
+
+## `res.setHeader('Set-Cookie', val)`
+
+This will no longer implicitly append `val` to the current list
+of `Set-Cookie` values. You will want to do that manually or use
+the `res.cookie` method to set cookies, which does this.
 
 # Changed in Express 4
 
