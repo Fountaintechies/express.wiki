@@ -90,3 +90,4 @@ Template engines that are Express compliant out of the box.
   - [view-helpers](https://github.com/madhums/node-view-helpers) -- An express middleware that provides common helper methods to the views.
   - [express-partial-response](https://github.com/nemtsov/express-partial-response) -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
   - [connect-image-optimus] (https://github.com/msemenistyi/connect-image-optimus) -- Connect/Express middleware for optimal image serving. Switches to webp/jpegxr if possible.
+  - [express-switch] (https://github.com/B3rn475/express-switch) -- express-switch is a pattern matching middleware for express
