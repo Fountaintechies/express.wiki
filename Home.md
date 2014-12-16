@@ -91,3 +91,4 @@ Template engines that are Express compliant out of the box.
   - [express-partial-response](https://github.com/nemtsov/express-partial-response) -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
   - [connect-image-optimus] (https://github.com/msemenistyi/connect-image-optimus) -- Connect/Express middleware for optimal image serving. Switches to webp/jpegxr if possible.
   - [express-switch] (https://github.com/B3rn475/express-switch) -- express-switch is a pattern matching middleware for express
+  - [express-formwork] (https://github.com/B3rn475/express-formwork) -- a completely asynchronous middleware for form validation and sanitization based on [validator] (https://github.com/chriso/validator.js)
