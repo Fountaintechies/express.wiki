@@ -22,6 +22,7 @@ Misc modules that extend Express or provide useful utilities.
  - [Express Path](https://github.com/hyubs/express-path) -- Easy route mapping for Express
  - [Express State](https://github.com/yahoo/express-state) -- Share configuration and state data of an Express app with the client-side via JavaScript.
  - [Express Shared Routes](https://github.com/hrajchert/express-shared-routes) -- Small library that let you name routes and easily create navigation components like menus and breadcrumbs.
+ - [express-switch] (https://github.com/B3rn475/express-switch) -- express-switch is a pattern matching middleware for express
 
 ## Template Engines
 
@@ -90,5 +91,4 @@ Template engines that are Express compliant out of the box.
   - [view-helpers](https://github.com/madhums/node-view-helpers) -- An express middleware that provides common helper methods to the views.
   - [express-partial-response](https://github.com/nemtsov/express-partial-response) -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
   - [connect-image-optimus] (https://github.com/msemenistyi/connect-image-optimus) -- Connect/Express middleware for optimal image serving. Switches to webp/jpegxr if possible.
-  - [express-switch] (https://github.com/B3rn475/express-switch) -- express-switch is a pattern matching middleware for express
   - [express-formwork] (https://github.com/B3rn475/express-formwork) -- a completely asynchronous middleware for form validation and sanitization based on [validator] (https://github.com/chriso/validator.js)
