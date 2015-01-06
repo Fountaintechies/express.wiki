@@ -52,7 +52,7 @@ app.use(bodyParser());
 app.use(app.router); // **this line will be removed**
 
 // more middleware (executes after routes)
-app.use(function(req, res, next);
+app.use(function(req, res, next) {});
 // error handling middleware
 app.use(function(err, req, res, next) {});
 
@@ -73,7 +73,7 @@ app.get('/' ...);
 app.post(...);
 
 // more middleware (executes after routes)
-app.use(function(req, res, next);
+app.use(function(req, res, next) {});
 // error handling middleware
 app.use(function(err, req, res, next) {});
 ```
