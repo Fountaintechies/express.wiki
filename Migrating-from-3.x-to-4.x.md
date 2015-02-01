@@ -24,7 +24,7 @@ Others documented here:
 
 This method is no longer available. 
 
-If you wish to configure different routes based on environment, use an `if` statement, or another module.
+If you wish to configure different routes based on environment, use either an `if` statement or another module.
 
 ```js
 app.configure('development', function() {
