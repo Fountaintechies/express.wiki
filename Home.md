@@ -32,7 +32,6 @@ Template engines that are Express compliant out of the box.
  - [Haml.js](http://github.com/visionmedia/haml.js) -- Haml implementation
  - [EJS](http://github.com/visionmedia/ejs) -- Embedded JavaScript template engine
  - [hbs](http://github.com/donpark/hbs) -- adapter for Handlebars.js, an extension of Mustache.js template engine
- - [express-handlebars](https://github.com/ericf/express-handlebars) -- A Handlebars view engine for Express which doesn't suck.
  - [h4e](https://github.com/tldrio/h4e) -- adapter for Hogan.js, with support for partials and layouts
  - [hulk-hogan](https://github.com/quangv/hulk-hogan) -- adapter for Twitter's [Hogan.js](http://twitter.github.com/hogan.js/) (Mustache syntax), with support for Partials
  - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
@@ -43,7 +42,7 @@ Template engines that are Express compliant out of the box.
  - [Haml-Coffee](https://github.com/netzpirat/haml-coffee) -- Haml templates where you can write inline CoffeeScript.
  - [Webfiller](https://github.com/haraldrudell/webfiller) -- plain-html5 dual-side rendering, self-configuring routes, organized source tree, 100% js.
  - [express-hbs](https://github.com/barc/express-hbs) -- Handlebars with layouts, partials and blocks for express 3 from [Barc](http://barc.com)
- - [express3-handlebars](https://github.com/ericf/express3-handlebars) -- A Handlebars view engine for Express which doesn't suck.
+ - [express-handlebars](https://github.com/ericf/express-handlebars) -- A Handlebars view engine for Express which doesn't suck.
  - [express-views-dom](https://github.com/adjohnson916/express-views-dom) -- A DOM view engine for Express.
  - [rivets-server](https://github.com/adjohnson916/rivets-server) -- Render Rivets.js templates on the server.
 
