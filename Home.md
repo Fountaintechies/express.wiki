@@ -32,6 +32,7 @@ Template engines that are Express compliant out of the box.
  - [Haml.js](http://github.com/visionmedia/haml.js) -- Haml implementation
  - [EJS](http://github.com/visionmedia/ejs) -- Embedded JavaScript template engine
  - [hbs](http://github.com/donpark/hbs) -- adapter for Handlebars.js, an extension of Mustache.js template engine
+ - [express-handlebars](https://github.com/ericf/express-handlebars) -- A Handlebars view engine for Express which doesn't suck.
  - [h4e](https://github.com/tldrio/h4e) -- adapter for Hogan.js, with support for partials and layouts
  - [hulk-hogan](https://github.com/quangv/hulk-hogan) -- adapter for Twitter's [Hogan.js](http://twitter.github.com/hogan.js/) (Mustache syntax), with support for Partials
  - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
