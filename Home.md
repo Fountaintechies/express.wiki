@@ -37,6 +37,7 @@ Template engines that are Express compliant out of the box.
  - [combyne.js](http://github.com/tbranyen/combyne.js) -- A template engine that hopefully works the way you'd expect.
  - [swig](https://github.com/paularmstrong/swig) -- fast, Django-like template engine
  - [Nunjucks](https://github.com/mozilla/nunjucks) -- inspired by jinja/twig
+ - [marko](https://github.com/marko-js/marko) -- A fast and lightweight HTML-based templating engine that compiles templates to CommonJS modules and supports streaming, async rendering and custom tags. (render directly to the HTTP response stream)
  - [whiskers](https://github.com/gsf/whiskers.js) -- small, fast, mustachioed
  - [Blade](https://github.com/bminer/node-blade) -- HTML Template Compiler, inspired by Jade & Haml
  - [Haml-Coffee](https://github.com/netzpirat/haml-coffee) -- Haml templates where you can write inline CoffeeScript.
