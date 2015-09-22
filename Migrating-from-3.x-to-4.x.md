@@ -188,3 +188,22 @@ See the Routes and [Routing docs](http://expressjs.com/4x/api.html#router) for m
 The Router has been overhauled. It is now a full-fledged middleware router. 
 
 The Router is a good way to separate your routes into files/modules—without sacrificing features like parameter matching and middleware. 
+
+# Deprecated since 3.x
+
+The following have been deprecated since 4.0 and affect you when upgrading from 3.x to the latest 4.x version. Check the [Changelog](https://github.com/strongloop/express/blob/master/History.md) for the latest changes.
+
+ * Deprecate leading `:` in `name` for `app.param(name, fn)`
+ * Deprecate `req.param()` -- use `req.params`, `req.body`, or `req.query` instead
+ * Deprecate `app.param(fn)`
+ * deprecate `res.sendfile` -- use `res.sendFile` instead
+ * deprecate `res.json(status, obj)` -- use `res.status(status).json(obj)` instead
+ * deprecate `res.jsonp(status, obj)` -- use `res.status(status).jsonp(obj)` instead
+ * deprecate `res.json(obj, status)` -- use `res.status.json(obj)` instead
+   - the edge-case `res.json(status, num)` requires `res.status(status).json(num)`
+ * deprecate `res.jsonp(obj, status)` -- use `res.status(status)jsonp(obj)` instead
+ * deprecate `res.send(status, body)` -- use `res.status(status).send(body)` instead
+ * deprecate `res.redirect(url, status)` -- use `res.redirect(status, url)` instead
+ * deprecate things with `depd` module
+ * deprecate `req.host` -- use `req.hostname` instead
+ * deprecate `app.del()` -- use `app.delete()` instead
