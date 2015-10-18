@@ -46,8 +46,9 @@ Template engines that are Express compliant out of the box.
  - [express-handlebars](https://github.com/ericf/express-handlebars) -- A Handlebars view engine for Express which doesn't suck.
  - [express-views-dom](https://github.com/adjohnson916/express-views-dom) -- A DOM view engine for Express.
  - [rivets-server](https://github.com/adjohnson916/rivets-server) -- Render Rivets.js templates on the server.
-
- The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
+ - [Exbars](https://github.com/YoussefKababe/exbars) -- A flexible Handlebars view engine for Express
+ 
+The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unifies the APIs of these template engines to a single Express-compatible API. 
 
 ## Frameworks built with Express
   - [Feathers](http://feathersjs.com) -- A minimal data driven wrapper that makes your app real-time in just a few lines.
