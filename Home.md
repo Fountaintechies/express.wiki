@@ -62,6 +62,7 @@ The [Consolidate.js](https://github.com/visionmedia/consolidate.js) library unif
   - [Matador](https://github.com/Obvious/matador) -- MVC framework by the guys at Twitter
   - [Lemmy](https://github.com/rock-n-code/lemmy) -- 49% Motherfucker | 51% Son of a Bitch Node.js + Express + Mocha flexible project boilerplate for Javascript/Coffee-Script coders written in Makefile.
   - [Mojito](https://github.com/yahoo/mojito) -- Yahoo's MVC framework
+  - [Moajs](https://github.com/moajs) -- Moajs is a full stack framework based expressjs、mongoose、bluebird、mocha.
   - [Tower.js](http://towerjs.org/) -- Full Stack Web Framework for Node.js and the Browser. Modeled after Ruby on Rails. Built for the client and server from the ground up.
   - [Railway-routes](https://github.com/1602/railway-routes) -- Low level library for generating Rails-style routes.
   - [Chungking](https://github.com/olalonde/chungking) -- Low level library for using Rails-style controllers with Express.
